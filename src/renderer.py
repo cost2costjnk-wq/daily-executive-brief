@@ -661,8 +661,10 @@ def build_daily_report_html(bundle: dict[str, Any], copied_book_image: str | Non
       </div>
     </section>
 
+    {build_agent_trace_html(bundle)}
+
     <footer class="foot mono">
-      <span>{esc(config.PUBLICATION_NAME)} · Edition #{bundle['edition_number']:03d}</span>
+      <span>{esc(config.PUBLICATION_NAME)} · Edition #{bundle['edition_number']:03d} · {esc(bundle.get('agent_mode', 'curated-zero-repeat'))}</span>
       <span>Generated {esc(bundle['generated_at_npt'])} · Zero-Repeat Ledger ({bundle['used_counts']['books']}/{bundle['catalog_sizes']['books']} books)</span>
     </footer>
   </div>
@@ -670,8 +672,38 @@ def build_daily_report_html(bundle: dict[str, Any], copied_book_image: str | Non
 </html>"""
 
 
+def build_agent_trace_html(bundle: dict[str, Any]) -> str:
+    trace = bundle.get("agent_trace") or {}
+    mode = trace.get("agent_mode", bundle.get("agent_mode", "curated-zero-repeat"))
+    signals = trace.get("live_signals") or []
+    sources = trace.get("grounding_sources") or []
+    if not signals and not sources and mode == "curated-zero-repeat":
+        return ""
+    sig_items = "".join(
+        f'<li><span class="mono" style="font-size:11px;color:var(--brass);">[{esc(s.get("topic","News"))}]</span> '
+        f'<a href="{esc(s.get("url","#"))}" target="_blank" rel="noopener noreferrer" style="color:var(--ink);">{esc(s.get("title",""))}</a></li>'
+        for s in signals[:6]
+    )
+    src_items = "".join(
+        f'<li><a href="{esc(s.get("url","#"))}" target="_blank" rel="noopener noreferrer" style="color:var(--emerald);">{esc(s.get("title",""))}</a></li>'
+        for s in sources[:6]
+    )
+    blocks = []
+    if sig_items:
+        blocks.append(f'<h3 style="font-size:17px;margin:10px 0 6px;">Live Signals Collected</h3><ul style="padding-left:18px;font-size:13.5px;margin:0;">{sig_items}</ul>')
+    if src_items:
+        blocks.append(f'<h3 style="font-size:17px;margin:14px 0 6px;">Research Grounding Sources</h3><ul style="padding-left:18px;font-size:13.5px;margin:0;">{src_items}</ul>')
+    return f"""<section class="chapter no-print" style="padding:22px 28px;">
+      <div class="chapter-head" style="margin-bottom:10px;">
+        <span>Autonomous Agent Run Trace</span>
+        <span class="mono">{esc(mode)}</span>
+      </div>
+      {''.join(blocks) if blocks else '<p style="font-size:13.5px;color:var(--muted);margin:0;">Verified unique edition recorded in state/history.json.</p>'}
+    </section>"""
+
+
 def render_daily_edition(bundle: dict[str, Any], uploaded_image: Path | None = None) -> Path:
-    """Write data.json, index.html, report.pdf, and 4 editorial PNG visual cards."""
+    """Write data.json, agent_trace.json, index.html, report.pdf, and 4 editorial PNG visual cards."""
     out_dir = config.DAILY_REPORTS_DIR / bundle["date"]
     out_dir.mkdir(parents=True, exist_ok=True)
 
@@ -679,12 +711,16 @@ def render_daily_edition(bundle: dict[str, Any], uploaded_image: Path | None = N
     img_uri = image_to_data_uri(copied_img) if copied_img else None
     copied_img_name = copied_img.name if copied_img else None
 
-    # Save structured edition data.
+    # Save structured edition data & autonomous agent run trace.
     import json
 
     (out_dir / "data.json").write_text(
         json.dumps(bundle, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
     )
+    if bundle.get("agent_trace"):
+        (out_dir / "agent_trace.json").write_text(
+            json.dumps(bundle["agent_trace"], indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
+        )
 
     # Render standalone HTML report.
     html_file = out_dir / "index.html"

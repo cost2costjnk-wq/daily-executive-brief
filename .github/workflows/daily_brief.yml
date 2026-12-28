@@ -1,4 +1,4 @@
-name: Daily Executive Brief (8:00 AM NPT)
+name: Daily Executive Brief Agent (8:00 AM NPT)
 
 on:
   schedule:
@@ -16,6 +16,16 @@ on:
           - weekly
           - both
           - rebuild-archive
+      agent_mode:
+        description: 'Research agent mode'
+        required: true
+        default: 'auto'
+        type: choice
+        options:
+          - auto
+          - gemini
+          - live-curated
+          - static
       book_title:
         description: 'Optional custom book title override'
         required: false
@@ -29,14 +39,17 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 jobs:
-  generate:
+  run-morning-agent:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
       TZ: Asia/Kathmandu
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-2.5-flash' }}
+      GH_TOKEN: ${{ github.token }}
 
     steps:
       - name: Checkout repository
@@ -60,14 +73,15 @@ jobs:
           fi
           command -v google-chrome || command -v chromium-browser || true
 
-      - name: Run report generator
+      - name: Run autonomous daily research agent
         run: |
           MODE="${{ github.event.inputs.mode || 'daily' }}"
+          AGENT_MODE="${{ github.event.inputs.agent_mode || 'auto' }}"
           TITLE="${{ github.event.inputs.book_title || '' }}"
           FORCE="${{ github.event.inputs.force || 'false' }}"
           DATE_NPT="$(TZ=Asia/Kathmandu date +%Y-%m-%d)"
 
-          ARGS=(--mode "$MODE" --date "$DATE_NPT")
+          ARGS=(--mode "$MODE" --agent-mode "$AGENT_MODE" --date "$DATE_NPT")
           if [ -n "$TITLE" ]; then
             ARGS+=(--book-title "$TITLE")
           fi
@@ -87,12 +101,13 @@ jobs:
           path: |
             reports/daily/*/report.pdf
             reports/daily/*/*.png
+            reports/daily/*/agent_trace.json
             reports/weekly/*/weekly-recap.pdf
             reports/weekly/*/*.png
           retention-days: 30
           if-no-files-found: warn
 
-      - name: Commit and push updated reports, history, and archive
+      - name: Commit and push updated reports, agent traces, history, and archive
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -101,6 +116,18 @@ jobs:
             echo "No new changes to commit."
           else
             DATE_NPT="$(TZ=Asia/Kathmandu date +%Y-%m-%d)"
-            git commit -m "chore(brief): publish ${DATE_NPT} edition (8:00 AM NPT)"
+            git commit -m "chore(agent): publish ${DATE_NPT} daily brief (8:00 AM NPT)"
             git push
+          fi
+
+      - name: Deliver morning brief via GitHub Issue notification
+        if: ${{ (github.event.inputs.mode || 'daily') != 'rebuild-archive' && (github.event.inputs.mode || 'daily') != 'weekly' }}
+        run: |
+          if [ -f reports/latest-title.txt ] && [ -f reports/latest-summary.md ]; then
+            TITLE="$(cat reports/latest-title.txt)"
+            gh issue create \
+              --repo "${{ github.repository }}" \
+              --title "$TITLE" \
+              --body-file reports/latest-summary.md \
+              || echo "Issue creation skipped."
           fi

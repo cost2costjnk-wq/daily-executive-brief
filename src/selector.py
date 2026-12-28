@@ -286,6 +286,8 @@ def select_daily_bundle(
     title_override: str | None = None,
     author_override: str | None = None,
     allow_existing_date: bool = False,
+    agent_bundle: dict[str, Any] | None = None,
+    agent_trace: dict[str, Any] | None = None,
 ) -> tuple[dict[str, Any], dict[str, Any], Path | None]:
     """Pick a completely non-repeating (book, marketing_trick, capital_strategy) bundle."""
     config.ensure_directories()
@@ -311,47 +313,66 @@ def select_daily_bundle(
     last_cap_cat = last_edition.get("capital_category")
 
     chosen_image = discover_incoming_image(explicit_image, history)
-    if chosen_image is not None:
-        book, image_hash = build_book_from_image(
-            chosen_image,
-            edition_date=edition_date,
-            title_override=title_override,
-            author_override=author_override,
-        )
+    if agent_bundle is not None and chosen_image is None and not title_override:
+        book = dict(agent_bundle["book"])
+        trick = dict(agent_bundle["marketing"])
+        strategy = dict(agent_bundle["capital"])
         book_cycle = int(history["cycles"].get("books", 1))
-        history["used_image_hashes"].append(image_hash)
-    elif title_override:
-        slug = re.sub(r"[^a-z0-9]+", "-", title_override.lower()).strip("-")[:24]
-        book = {
-            "id": f"custom-{slug}-{edition_date}",
-            "title": title_override,
-            "author": author_override or "Custom Request",
-            "year": int(edition_date[:4]),
-            "category": "Custom Selection",
-            "reading_time": "Self-paced",
-            "accent": "#1B5E43",
-            "thesis": f"Focused executive synthesis around '{title_override}', paired with behavioral marketing and compounding capital execution.",
-            "pillars": [
-                {"title": "Distill the Thesis", "detail": "Capture the central argument of this book in two crisp sentences without jargon."},
-                {"title": "Extract One Play", "detail": "Convert the strongest chapter into an immediate experiment you can finish within 48 hours."},
-                {"title": "Measure the Outcome", "detail": "Track whether this idea improves conversion, decision speed, or net capital return."},
-            ],
-            "key_idea": "Reading creates potential energy; immediate execution converts it into compounding results.",
-            "daily_action": f"Write one practical takeaway from '{title_override}' and schedule it on today's calendar.",
-            "decision_context": "Custom edition requested via CLI or GitHub Actions input.",
-            "source_origin": "manual-title",
-        }
-        book_cycle = int(history["cycles"].get("books", 1))
+        mkt_cycle = int(history["cycles"].get("marketing", 1))
+        cap_cycle = int(history["cycles"].get("capital", 1))
+        for key, item_id in (("used_books", book["id"]), ("used_marketing", trick["id"]), ("used_capital", strategy["id"])):
+            if item_id not in history[key]:
+                history[key].append(item_id)
     else:
-        book, book_cycle = pick_unique_item(books, history, "used_books", "books", last_book_cat)
+        if chosen_image is not None:
+            book, image_hash = build_book_from_image(
+                chosen_image,
+                edition_date=edition_date,
+                title_override=title_override,
+                author_override=author_override,
+            )
+            book_cycle = int(history["cycles"].get("books", 1))
+            history["used_image_hashes"].append(image_hash)
+        elif title_override:
+            slug = re.sub(r"[^a-z0-9]+", "-", title_override.lower()).strip("-")[:24]
+            book = {
+                "id": f"custom-{slug}-{edition_date}",
+                "title": title_override,
+                "author": author_override or "Custom Request",
+                "year": int(edition_date[:4]),
+                "category": "Custom Selection",
+                "reading_time": "Self-paced",
+                "accent": "#1B5E43",
+                "thesis": f"Focused executive synthesis around '{title_override}', paired with behavioral marketing and compounding capital execution.",
+                "pillars": [
+                    {"title": "Distill the Thesis", "detail": "Capture the central argument of this book in two crisp sentences without jargon."},
+                    {"title": "Extract One Play", "detail": "Convert the strongest chapter into an immediate experiment you can finish within 48 hours."},
+                    {"title": "Measure the Outcome", "detail": "Track whether this idea improves conversion, decision speed, or net capital return."},
+                ],
+                "key_idea": "Reading creates potential energy; immediate execution converts it into compounding results.",
+                "daily_action": f"Write one practical takeaway from '{title_override}' and schedule it on today's calendar.",
+                "decision_context": "Custom edition requested via CLI or GitHub Actions input.",
+                "source_origin": "manual-title",
+            }
+            book_cycle = int(history["cycles"].get("books", 1))
+        else:
+            book, book_cycle = pick_unique_item(books, history, "used_books", "books", last_book_cat)
 
-    trick, mkt_cycle = pick_unique_item(marketing, history, "used_marketing", "marketing", last_mkt_cat)
-    strategy, cap_cycle = pick_unique_item(capital, history, "used_capital", "capital", last_cap_cat)
+        trick, mkt_cycle = pick_unique_item(marketing, history, "used_marketing", "marketing", last_mkt_cat)
+        strategy, cap_cycle = pick_unique_item(capital, history, "used_capital", "capital", last_cap_cat)
 
     edition_number = len(history.get("editions", [])) + 1
     if allow_existing_date and edition_date in existing_dates:
         history["editions"] = [e for e in history["editions"] if e["date"] != edition_date]
         edition_number = len(history["editions"]) + 1
+
+    trace = agent_trace or {
+        "agent_mode": "curated-zero-repeat",
+        "live_signals": [],
+        "grounding_sources": [],
+        "attempts": 0,
+        "steps": [],
+    }
 
     bundle = {
         "edition_number": edition_number,
@@ -361,6 +382,8 @@ def select_daily_bundle(
         "timezone": config.TIMEZONE_NAME,
         "schedule": config.SCHEDULE_LABEL,
         "generated_at_npt": datetime.now(config.TIMEZONE).strftime("%Y-%m-%d %H:%M NPT"),
+        "agent_mode": trace.get("agent_mode", "curated-zero-repeat"),
+        "agent_trace": trace,
         "cycles": {
             "books": book_cycle,
             "marketing": mkt_cycle,
@@ -385,6 +408,7 @@ def select_daily_bundle(
         {
             "edition_number": edition_number,
             "date": edition_date,
+            "agent_mode": trace.get("agent_mode", "curated-zero-repeat"),
             "book_id": book["id"],
             "book_title": book["title"],
             "book_category": book["category"],

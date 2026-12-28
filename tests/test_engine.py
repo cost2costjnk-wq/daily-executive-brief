@@ -98,6 +98,31 @@ class TestDailyExecutiveBrief(unittest.TestCase):
         self.assertEqual(config.LANGUAGE_NAME, "English")
         self.assertEqual(config.TIMEZONE_NAME, "Asia/Kathmandu")
 
+    def test_agent_fuzzy_deduplication(self) -> None:
+        from src import agent
+
+        past = ["The Psychology of Money", "Decoy Pricing Architecture", "Broad Index Fund Compounding (DCA)"]
+        self.assertTrue(agent.is_duplicate_topic("Psychology of Money: Summary", past))
+        self.assertTrue(agent.is_duplicate_topic("decoy-pricing architecture!", past))
+        self.assertFalse(agent.is_duplicate_topic("Alchemy: The Dark Art of Marketing", past))
+
+    def test_agent_bundle_validator_blocks_repeats_and_bad_rates(self) -> None:
+        from src import agent
+
+        bad = {
+            "book": dict(self.books[0]),
+            "marketing": dict(self.marketing[0]),
+            "capital": dict(self.capital[0], annual_rate_pct=99.0),
+        }
+        errs = agent.validate_agent_bundle(
+            bad,
+            past_books=[self.books[0]["title"]],
+            past_mkt=[],
+            past_cap=[],
+        )
+        self.assertTrue(any("DUPLICATE book" in e for e in errs))
+        self.assertTrue(any("annual_rate_pct" in e for e in errs))
+
 
 if __name__ == "__main__":
     unittest.main()

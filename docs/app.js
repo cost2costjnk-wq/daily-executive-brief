@@ -89,8 +89,12 @@ function renderLedger() {
 }
 
 async function init() {
-  const res = await fetch('archive-data.json');
-  archiveData = await res.json();
+  if (window.__ARCHIVE_DATA__) {
+    archiveData = window.__ARCHIVE_DATA__;
+  } else {
+    const res = await fetch('archive-data.json');
+    archiveData = await res.json();
+  }
   document.querySelectorAll('.tab').forEach(b => b.addEventListener('click', () => setTab(b.dataset.tab)));
   document.getElementById('search-input')?.addEventListener('input', renderDaily);
   document.getElementById('risk-filter')?.addEventListener('change', renderDaily);

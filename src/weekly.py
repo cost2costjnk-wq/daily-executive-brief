@@ -8,7 +8,7 @@ from datetime import datetime
 from pathlib import Path
 from typing import Any
 
-from . import charts, config, renderer, selector
+from . import agent, charts, config, renderer, selector
 
 
 def iso_week_label(date_str: str) -> str:
@@ -236,6 +236,7 @@ def build_weekly_html(weekly: dict[str, Any], daily_bundles: list[dict[str, Any]
 
     <section>
       <h2 style="margin-top:0;">Standout Signals of the Week</h2>
+      {f'<p style="font-family:Newsreader,Bitstream Charter,Georgia,serif;font-size:18px;border-left:4px solid var(--emerald);padding:8px 16px;background:var(--tint);margin:0 0 18px;">{renderer.esc(weekly["executive_narrative"])}</p>' if weekly.get("executive_narrative") else ''}
       <div class="highlights">
         <div class="hl" style="border-color:var(--terracotta);">
           <div class="mono" style="font-size:11px;color:var(--terracotta);font-weight:700;">HIGHEST-IMPACT TACTIC</div>
@@ -303,6 +304,9 @@ def generate_weekly_recap(end_date: str | None = None, limit: int = 7) -> dict[s
     ref_date = end_date or daily_bundles[-1]["date"]
     week_label = iso_week_label(ref_date)
     payload = build_weekly_payload(daily_bundles, week_label)
+    ai_narrative = agent.try_gemini_weekly_narrative(payload)
+    if ai_narrative:
+        payload["executive_narrative"] = ai_narrative
 
     out_dir = config.WEEKLY_REPORTS_DIR / week_label
     out_dir.mkdir(parents=True, exist_ok=True)

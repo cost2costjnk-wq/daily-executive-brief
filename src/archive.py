@@ -325,8 +325,12 @@ function renderLedger() {
 }
 
 async function init() {
-  const res = await fetch('archive-data.json');
-  archiveData = await res.json();
+  if (window.__ARCHIVE_DATA__) {
+    archiveData = window.__ARCHIVE_DATA__;
+  } else {
+    const res = await fetch('archive-data.json');
+    archiveData = await res.json();
+  }
   document.querySelectorAll('.tab').forEach(b => b.addEventListener('click', () => setTab(b.dataset.tab)));
   document.getElementById('search-input')?.addEventListener('input', renderDaily);
   document.getElementById('risk-filter')?.addEventListener('change', renderDaily);
@@ -507,6 +511,7 @@ python3 -m src.generate_report --mode daily --image path/to/book_cover.jpg --boo
       <span>Last rebuilt {archive_payload['updated_at_npt']}</span>
     </footer>
   </div>
+  <script>window.__ARCHIVE_DATA__ = {json.dumps(archive_payload, ensure_ascii=False)};</script>
   <script src="app.js"></script>
 </body>
 </html>

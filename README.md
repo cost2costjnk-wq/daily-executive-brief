@@ -61,9 +61,23 @@ python3 -m unittest discover -s tests -v
 
 Every daily 8:00 AM NPT GitHub Actions run automatically commits the new edition and refreshes `/docs`.
 
-## Optional Enhancements
+## Autonomous Daily Agent Mode (Live, Not Static!)
 
-- **Custom Book Photo Vision Extraction**: Add a `GEMINI_API_KEY` secret in **Settings → Secrets and variables → Actions** to automatically read covers/pages uploaded to `uploads/incoming/`. Without any API key, the project runs 100% locally with zero external cost.
-- **Local Machine Scheduling**: Run `bash scripts/install_local_cron.sh` to mirror the 8:00 AM NPT schedule locally via `cron`.
+Every morning at **02:15 UTC (8:00 AM NPT)**, `.github/workflows/daily_brief.yml` runs [`src/agent.py`](src/agent.py) through a full multi-step agent loop:
+
+1. **Memory & Exclusion Check** — Reads `state/history.json` so the agent is forbidden from repeating any past book, marketing tactic, capital strategy, or uploaded image hash.
+2. **Live Signal Collection** — Pulls fresh marketing, business, and investing RSS headlines plus verifies book metadata via the public **Open Library API**.
+3. **AI Research & Synthesis** — When `GEMINI_API_KEY` is saved in repository secrets, uses **Gemini 2.5 Flash + Google Search grounding** to discover and author a **brand-new** daily edition (and Sunday executive narrative synthesis!).
+4. **Self-Verification & Retry Loop** — Validates schema completeness, realistic capital return bounds, and runs **fuzzy duplicate detection** (retries up to 3× automatically if any topic is similar to a past edition).
+5. **Visual Production & Delivery** — Generates 4 PNG infographic cards + printable A4 PDF + refreshes `/docs` Pages + saves `agent_trace.json`.
+6. **8:00 AM Morning Notification** — Opens a fresh **GitHub Issue** titled `[Daily Brief] YYYY-MM-DD — <Book> | <Marketing> | <Capital>` embedding the cover poster and PDF download links so you receive an email/push notification every morning.
+
+### Activate Live AI Agent Runs (2 Minutes)
+1. Get a free or paid Gemini API key from Google AI Studio.
+2. Go to this repo's **Settings → Secrets and variables → Actions → New repository secret**.
+3. Name: `GEMINI_API_KEY`, Value: your key → click **Add secret**. *(Optional: add repository variable `GEMINI_MODEL`, default `gemini-2.5-flash`.)*
+4. Click **Actions → Daily Executive Brief Agent (8:00 AM NPT) → Run workflow** to test immediately!
+
+*(Without `GEMINI_API_KEY`, the workflow still runs daily using live RSS signals + the curated 36-day zero-repeat catalog so nothing breaks.)*
 
 > **Disclaimer**: Capital and compounding sections are simplified educational illustrations of financial mechanics—not guaranteed returns or licensed financial advice.
