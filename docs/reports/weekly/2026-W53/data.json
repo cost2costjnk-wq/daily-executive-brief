@@ -1,0 +1,141 @@
+{
+  "week_label": "2026-W53",
+  "start_date": "2026-12-22",
+  "end_date": "2026-12-28",
+  "days_covered": 7,
+  "language": "English",
+  "timezone": "Asia/Kathmandu",
+  "generated_at_npt": "2026-12-28 20:03 NPT",
+  "metrics": {
+    "avg_marketing_impact": 8.9,
+    "avg_capital_rate_pct": 10.36,
+    "unique_books": 7,
+    "unique_marketing": 7,
+    "unique_capital": 7,
+    "book_categories": {
+      "Wealth & Behavior": 1,
+      "Marketing & Psychology": 1,
+      "Execution & Systems": 1,
+      "Brand Strategy": 1,
+      "Strategy & Ventures": 1,
+      "Decision Science": 1,
+      "Communication & Copy": 1
+    },
+    "risk_mix": {
+      "Moderate": 3,
+      "Conservative": 4
+    }
+  },
+  "highlights": {
+    "top_marketing": {
+      "date": "2026-12-26",
+      "name": "Reverse-Risk Guarantee",
+      "score": 9.3,
+      "swipe_after": "30-Day Proof Guarantee: If you don't save at least 5 hours in month one, email one line for a full refund."
+    },
+    "highest_capital": {
+      "date": "2026-12-27",
+      "name": "Early-Payment Supplier Discount Capture",
+      "rate_pct": 18.0
+    },
+    "safest_capital": {
+      "date": "2026-12-25",
+      "name": "Expense Elimination as Guaranteed Return",
+      "risk_score": 1,
+      "risk_tier": "Conservative"
+    }
+  },
+  "top_actions": [
+    "Apply 'Reverse-Risk Guarantee' to one live headline, email, or pricing page and track Net Revenue After Refunds.",
+    "Complete the 15-minute action from Zero to One: List one belief about your industry that almost everyone repeats, and ask what opposite angle might actually be true.",
+    "Review 'Expense Elimination as Guaranteed Return' (Conservative risk): Review the last 60 days of statements and redirect two unused subscriptions straight into savings/debt paydown.",
+    "Evaluate one small bounded test for 'Early-Payment Supplier Discount Capture' (18.0% illustrative benchmark).",
+    "Audit your weekly wins every Sunday at 8:00 AM NPT and drop the lowest-return task next week."
+  ],
+  "days": [
+    {
+      "date": "2026-12-22",
+      "edition_number": 1,
+      "book_title": "The Psychology of Money",
+      "book_author": "Morgan Housel",
+      "book_key_idea": "Controlling your time is the highest dividend money pays.",
+      "marketing_name": "Decoy Pricing Architecture",
+      "marketing_impact": 9.2,
+      "capital_name": "Broad Index Fund Compounding (DCA)",
+      "capital_risk_tier": "Moderate",
+      "capital_rate_pct": 8.0
+    },
+    {
+      "date": "2026-12-23",
+      "edition_number": 2,
+      "book_title": "Influence: The Psychology of Persuasion",
+      "book_author": "Robert Cialdini",
+      "book_key_idea": "People decide emotionally using trusted cues, then justify rationally with facts.",
+      "marketing_name": "Loss Aversion Reframing",
+      "marketing_impact": 8.8,
+      "capital_name": "Fixed-Deposit / Treasury Bill Ladder",
+      "capital_risk_tier": "Conservative",
+      "capital_rate_pct": 6.0
+    },
+    {
+      "date": "2026-12-24",
+      "edition_number": 3,
+      "book_title": "Atomic Habits",
+      "book_author": "James Clear",
+      "book_key_idea": "Goals determine direction, but systems determine progress.",
+      "marketing_name": "Price Anchoring First",
+      "marketing_impact": 9.0,
+      "capital_name": "Dividend Reinvestment Flywheel (DRIP)",
+      "capital_risk_tier": "Moderate",
+      "capital_rate_pct": 7.5
+    },
+    {
+      "date": "2026-12-25",
+      "edition_number": 4,
+      "book_title": "Positioning: The Battle for Your Mind",
+      "book_author": "Al Ries & Jack Trout",
+      "book_key_idea": "The best message is an oversimplified truth anchored to what the buyer already knows.",
+      "marketing_name": "Specific Social Proof",
+      "marketing_impact": 8.9,
+      "capital_name": "Expense Elimination as Guaranteed Return",
+      "capital_risk_tier": "Conservative",
+      "capital_rate_pct": 10.0
+    },
+    {
+      "date": "2026-12-26",
+      "edition_number": 5,
+      "book_title": "Zero to One",
+      "book_author": "Peter Thiel & Blake Masters",
+      "book_key_idea": "Competition erodes margins; differentiated monopoly power funds long-term innovation.",
+      "marketing_name": "Reverse-Risk Guarantee",
+      "marketing_impact": 9.3,
+      "capital_name": "Automated Profit-First Split",
+      "capital_risk_tier": "Conservative",
+      "capital_rate_pct": 9.0
+    },
+    {
+      "date": "2026-12-27",
+      "edition_number": 6,
+      "book_title": "Thinking, Fast and Slow",
+      "book_author": "Daniel Kahneman",
+      "book_key_idea": "What you see is all there is—unless you deliberately pause and invite outside data.",
+      "marketing_name": "Zeigarnik Open Loop",
+      "marketing_impact": 8.4,
+      "capital_name": "Early-Payment Supplier Discount Capture",
+      "capital_risk_tier": "Conservative",
+      "capital_rate_pct": 18.0
+    },
+    {
+      "date": "2026-12-28",
+      "edition_number": 7,
+      "book_title": "Made to Stick",
+      "book_author": "Chip Heath & Dan Heath",
+      "book_key_idea": "If your message tries to say three things, it usually says none of them.",
+      "marketing_name": "Micro-Commitment Ladder",
+      "marketing_impact": 8.7,
+      "capital_name": "Bulk Inventory Turnover Arbitrage",
+      "capital_risk_tier": "Moderate",
+      "capital_rate_pct": 14.0
+    }
+  ]
+}

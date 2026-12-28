@@ -1,0 +1,86 @@
+{
+  "edition_number": 2,
+  "date": "2026-12-23",
+  "language": "English",
+  "language_code": "en",
+  "timezone": "Asia/Kathmandu",
+  "schedule": "8:00 AM NPT Daily (02:15 UTC)",
+  "generated_at_npt": "2026-12-28 20:02 NPT",
+  "cycles": {
+    "books": 1,
+    "marketing": 1,
+    "capital": 1
+  },
+  "catalog_sizes": {
+    "books": 36,
+    "marketing": 36,
+    "capital": 36
+  },
+  "used_counts": {
+    "books": 2,
+    "marketing": 2,
+    "capital": 2
+  },
+  "book": {
+    "id": "bk-002",
+    "title": "Influence: The Psychology of Persuasion",
+    "author": "Robert Cialdini",
+    "year": 1984,
+    "category": "Marketing & Psychology",
+    "reading_time": "7 hr",
+    "accent": "#A63D2F",
+    "thesis": "Human brains rely on mental shortcuts to decide quickly. Ethical communicators align their offers with seven predictable persuasion levers.",
+    "pillars": [
+      {
+        "title": "Reciprocity First",
+        "detail": "Give genuine, disproportionate value before making a request; people naturally feel drawn to return the favor."
+      },
+      {
+        "title": "Social Proof & Consensus",
+        "detail": "When uncertain, buyers mirror peers who look most similar to themselves and show verifiable outcomes."
+      },
+      {
+        "title": "Commitment & Consistency",
+        "detail": "Small voluntary agreements create identity alignment, making larger follow-through far more likely."
+      }
+    ],
+    "key_idea": "People decide emotionally using trusted cues, then justify rationally with facts.",
+    "daily_action": "Add one peer-specific proof point (role, city, or concrete result) right beside your primary call-to-action.",
+    "decision_context": "Best when designing landing pages, proposals, or sales conversations."
+  },
+  "marketing": {
+    "id": "mk-003",
+    "name": "Loss Aversion Reframing",
+    "category": "Conversion Copy",
+    "trigger": "Pain vs. Gain Asymmetry",
+    "difficulty": "Low",
+    "impact_score": 8.8,
+    "accent": "#9E2A2B",
+    "mechanism": "Humans work roughly twice as hard to avoid losing something they already have than to acquire an equivalent new gain.",
+    "real_world_example": "Home-insulation marketers tripled conversions by changing 'Save $300/yr on heating' to 'Stop leaking $25/mo through your roof every single month.'",
+    "swipe_before": "Automate invoicing to gain 5 extra hours a week.",
+    "swipe_after": "Stop losing 20 billable hours a month to manual invoice chasing.",
+    "playbook_steps": [
+      "Audit your top headline and calculate what inaction costs the buyer every month.",
+      "Split-test a gain headline against an honest cost-of-delay headline.",
+      "Pair the risk statement immediately with a calm, effortless path to stop the leak."
+    ],
+    "ethics_guardrail": "Highlight real, measurable opportunity costs rather than fear-mongering or manufactured emergencies.",
+    "metric_to_track": "Landing Page CTR & Free-Trial Start Rate"
+  },
+  "capital": {
+    "id": "cp-002",
+    "name": "Fixed-Deposit / Treasury Bill Ladder",
+    "category": "Fixed Income",
+    "risk_tier": "Conservative",
+    "risk_score": 2,
+    "liquidity": "Staggered (Monthly/Quarterly)",
+    "time_horizon": "3–24 months",
+    "annual_rate_pct": 6.0,
+    "accent": "#234E70",
+    "core_mechanism": "Split idle cash evenly into staggered maturities (e.g., 3, 6, 9, and 12 months) so one rung matures regularly while longer rungs capture higher interest yields.",
+    "why_money_grows": "Turns stagnant checking balances into predictable contractual interest income while preserving liquidity windows for opportunities or emergencies.",
+    "risk_controls": "Diversify across reputable regulated institutions/sovereign bills; verify early-redemption penalties and deposit insurance caps.",
+    "first_step": "Divide your non-emergency surplus cash into 4 equal buckets and stagger renewal dates cleanly."
+  }
+}

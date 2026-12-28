@@ -1,0 +1,86 @@
+{
+  "edition_number": 1,
+  "date": "2026-12-22",
+  "language": "English",
+  "language_code": "en",
+  "timezone": "Asia/Kathmandu",
+  "schedule": "8:00 AM NPT Daily (02:15 UTC)",
+  "generated_at_npt": "2026-12-28 20:02 NPT",
+  "cycles": {
+    "books": 1,
+    "marketing": 1,
+    "capital": 1
+  },
+  "catalog_sizes": {
+    "books": 36,
+    "marketing": 36,
+    "capital": 36
+  },
+  "used_counts": {
+    "books": 1,
+    "marketing": 1,
+    "capital": 1
+  },
+  "book": {
+    "id": "bk-001",
+    "title": "The Psychology of Money",
+    "author": "Morgan Housel",
+    "year": 2020,
+    "category": "Wealth & Behavior",
+    "reading_time": "6 hr",
+    "accent": "#1B5E43",
+    "thesis": "Doing well with money has little to do with spreadsheets and far more to do with how you behave, stay patient, and manage ego and fear.",
+    "pillars": [
+      {
+        "title": "Compounding Needs Time",
+        "detail": "Most extraordinary wealth is built slowly through uninterrupted decades, not clever one-year bets."
+      },
+      {
+        "title": "Getting vs. Staying Wealthy",
+        "detail": "Making money requires optimism and risk-taking; keeping money requires humility and a margin of safety."
+      },
+      {
+        "title": "Wealth Is What You Don't See",
+        "detail": "Real wealth is unspent options and flexibility—not visible status purchases that drain future compounding."
+      }
+    ],
+    "key_idea": "Controlling your time is the highest dividend money pays.",
+    "daily_action": "Write down one recurring expense you keep mainly for appearance and calculate its 10-year compounded value at 8% annual return.",
+    "decision_context": "Best when tempted by hype, rapid speculation, or lifestyle inflation."
+  },
+  "marketing": {
+    "id": "mk-001",
+    "name": "Decoy Pricing Architecture",
+    "category": "Pricing Psychology",
+    "trigger": "Relativity Bias",
+    "difficulty": "Low",
+    "impact_score": 9.2,
+    "accent": "#A63D2F",
+    "mechanism": "Buyers struggle to judge an absolute price in isolation. Introducing a strategically priced 'decoy' option makes your highest-margin target tier look like an unmistakable bargain.",
+    "real_world_example": "The Economist famously offered Web ($59), Print ($125), and Print + Web ($125). Almost nobody picked Print alone—its sole job was making the bundle appear wildly superior.",
+    "swipe_before": "Basic: $19/mo  |  Pro: $49/mo",
+    "swipe_after": "Digital: $19/mo  |  Print Only: $49/mo  |  Print + Digital Complete: $49/mo (Most Popular)",
+    "playbook_steps": [
+      "Identify your highest-margin target package you actually want customers to select.",
+      "Place an asymmetrically inferior middle or sibling tier priced close to it.",
+      "Measure tier distribution for 14 days and retire the decoy if total revenue stays flat."
+    ],
+    "ethics_guardrail": "Keep every listed option honest, deliverable, and genuinely usable—never fake scarcity or hidden fees.",
+    "metric_to_track": "Average Order Value (AOV) & Target-Tier Share %"
+  },
+  "capital": {
+    "id": "cp-001",
+    "name": "Broad Index Fund Compounding (DCA)",
+    "category": "Public Equities",
+    "risk_tier": "Moderate",
+    "risk_score": 5,
+    "liquidity": "High (T+2 days)",
+    "time_horizon": "7–20+ years",
+    "annual_rate_pct": 8.0,
+    "accent": "#1B5E43",
+    "core_mechanism": "Automatically invest a fixed amount every month into diversified, low-fee broad market index funds so your money owns hundreds of profitable enterprises compounding earnings globally.",
+    "why_money_grows": "Dividends buy extra shares while corporate profits grow over decades—averaging smoothly through market highs and dips without guessing timing.",
+    "risk_controls": "Never invest short-term bill money (needed inside 5 years); ignore headlines and automate contributions right after payday.",
+    "first_step": "Audit available low-cost index funds or ETFs accessible in your country and set one modest recurring monthly investment rule."
+  }
+}

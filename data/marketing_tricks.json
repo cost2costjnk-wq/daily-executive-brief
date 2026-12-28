@@ -1,0 +1,722 @@
+[
+  {
+    "id": "mk-001",
+    "name": "Decoy Pricing Architecture",
+    "category": "Pricing Psychology",
+    "trigger": "Relativity Bias",
+    "difficulty": "Low",
+    "impact_score": 9.2,
+    "accent": "#A63D2F",
+    "mechanism": "Buyers struggle to judge an absolute price in isolation. Introducing a strategically priced 'decoy' option makes your highest-margin target tier look like an unmistakable bargain.",
+    "real_world_example": "The Economist famously offered Web ($59), Print ($125), and Print + Web ($125). Almost nobody picked Print alone—its sole job was making the bundle appear wildly superior.",
+    "swipe_before": "Basic: $19/mo  |  Pro: $49/mo",
+    "swipe_after": "Digital: $19/mo  |  Print Only: $49/mo  |  Print + Digital Complete: $49/mo (Most Popular)",
+    "playbook_steps": [
+      "Identify your highest-margin target package you actually want customers to select.",
+      "Place an asymmetrically inferior middle or sibling tier priced close to it.",
+      "Measure tier distribution for 14 days and retire the decoy if total revenue stays flat."
+    ],
+    "ethics_guardrail": "Keep every listed option honest, deliverable, and genuinely usable—never fake scarcity or hidden fees.",
+    "metric_to_track": "Average Order Value (AOV) & Target-Tier Share %"
+  },
+  {
+    "id": "mk-002",
+    "name": "Price Anchoring First",
+    "category": "Pricing Psychology",
+    "trigger": "Anchoring Heuristic",
+    "difficulty": "Low",
+    "impact_score": 9.0,
+    "accent": "#8C5A2B",
+    "mechanism": "The very first figure a buyer sees sets the subconscious yardstick for every number that follows, making subsequent prices feel modest or expensive purely by contrast.",
+    "real_world_example": "Luxury boutiques display a $4,800 hero jacket near the entrance so a $650 sweater inside feels comparatively reasonable.",
+    "swipe_before": "Our complete branding kit is $1,200.",
+    "swipe_after": "Hiring a senior agency averages $12,000+. Our complete branding kit delivers the same core assets for $1,200.",
+    "playbook_steps": [
+      "Always order pricing tables from highest tier (Enterprise/VIP) to lowest tier left-to-right.",
+      "Quantify the cost of the buyer's real alternative (agency, lost hours, error cost) before revealing your price.",
+      "State the total annual value delivered separately from the monthly payment."
+    ],
+    "ethics_guardrail": "Only cite realistic, verifiable comparison benchmarks—never invent inflated 'was $9,999' strikethrough numbers.",
+    "metric_to_track": "Proposal Close Rate & Discount Request Frequency"
+  },
+  {
+    "id": "mk-003",
+    "name": "Loss Aversion Reframing",
+    "category": "Conversion Copy",
+    "trigger": "Pain vs. Gain Asymmetry",
+    "difficulty": "Low",
+    "impact_score": 8.8,
+    "accent": "#9E2A2B",
+    "mechanism": "Humans work roughly twice as hard to avoid losing something they already have than to acquire an equivalent new gain.",
+    "real_world_example": "Home-insulation marketers tripled conversions by changing 'Save $300/yr on heating' to 'Stop leaking $25/mo through your roof every single month.'",
+    "swipe_before": "Automate invoicing to gain 5 extra hours a week.",
+    "swipe_after": "Stop losing 20 billable hours a month to manual invoice chasing.",
+    "playbook_steps": [
+      "Audit your top headline and calculate what inaction costs the buyer every month.",
+      "Split-test a gain headline against an honest cost-of-delay headline.",
+      "Pair the risk statement immediately with a calm, effortless path to stop the leak."
+    ],
+    "ethics_guardrail": "Highlight real, measurable opportunity costs rather than fear-mongering or manufactured emergencies.",
+    "metric_to_track": "Landing Page CTR & Free-Trial Start Rate"
+  },
+  {
+    "id": "mk-004",
+    "name": "Specific Social Proof",
+    "category": "Trust & Credibility",
+    "trigger": "Similarity Consensus",
+    "difficulty": "Low",
+    "impact_score": 8.9,
+    "accent": "#1B5E43",
+    "mechanism": "Generic praise ('Great service!') registers as ad noise. Concrete, relatable outcomes from buyers matching the prospect's exact profile lower perceived risk immediately.",
+    "real_world_example": "SaaS onboarding pages showing 'Trusted by 412 boutique dental clinics across 6 countries' outperform 'Trusted by thousands of happy businesses.'",
+    "swipe_before": "Loved by customers worldwide!",
+    "swipe_after": "Used by 148 independent retailers to cut stockouts by 31% in 60 days.",
+    "playbook_steps": [
+      "Collect before-and-after metrics from 3–5 happy clients in your exact target niche.",
+      "Place the single most relatable testimonial directly adjacent to the checkout or booking button.",
+      "Include role, business type, and one specific number whenever permitted."
+    ],
+    "ethics_guardrail": "Every number and quote must be real, verifiable, and approved by the customer.",
+    "metric_to_track": "Checkout Conversion Rate"
+  },
+  {
+    "id": "mk-005",
+    "name": "Reverse-Risk Guarantee",
+    "category": "Offer Design",
+    "trigger": "Risk Removal",
+    "difficulty": "Medium",
+    "impact_score": 9.3,
+    "accent": "#234E70",
+    "mechanism": "Most stalled deals are not caused by disbelief in the upside—they stall because the buyer fears looking foolish if it fails. Moving the risk onto the seller removes friction.",
+    "real_world_example": "Zappos eliminated online shoe-sizing fear with free shipping and 365-day free returns, unlocking explosive repeat trust.",
+    "swipe_before": "All sales final. Contact support with any issues.",
+    "swipe_after": "30-Day Proof Guarantee: If you don't save at least 5 hours in month one, email one line for a full refund.",
+    "playbook_steps": [
+      "Ask 5 hesitant prospects what single worst-case outcome stopped them from buying.",
+      "Design a crisp, conditional guarantee directly neutralising that exact fear.",
+      "Track refund rate separately from net revenue lift—conversions almost always dwarf refunds."
+    ],
+    "ethics_guardrail": "Honor guarantees promptly and cheerfully with zero hoops or awkward calls.",
+    "metric_to_track": "Net Revenue After Refunds"
+  },
+  {
+    "id": "mk-006",
+    "name": "Zeigarnik Open Loop",
+    "category": "Content & Email",
+    "trigger": "Incomplete Task Tension",
+    "difficulty": "Low",
+    "impact_score": 8.4,
+    "accent": "#4A4E69",
+    "mechanism": "The brain keeps unfinished patterns and unanswered questions active in working memory, pulling readers smoothly into the next paragraph, email, or episode.",
+    "real_world_example": "Checklist progress bars ('Your profile is 60% complete') drive far higher completion than blank prompts.",
+    "swipe_before": "Read our weekly marketing tips newsletter.",
+    "swipe_after": "3 pricing leaks hurt small shops—#2 cost one bakery $1,400 last quarter. Here's how to spot it:",
+    "playbook_steps": [
+      "Open emails or articles with a concrete unfinished observation or numbered checklist.",
+      "Add progress indicators to onboarding, quizzes, and multi-step forms.",
+      "Always close the loop cleanly so trust compounds rather than feeling clickbaity."
+    ],
+    "ethics_guardrail": "Always pay off the promised answer generously inside the same piece.",
+    "metric_to_track": "Email Open Rate & Scroll Depth"
+  },
+  {
+    "id": "mk-007",
+    "name": "Micro-Commitment Ladder",
+    "category": "Funnel Strategy",
+    "trigger": "Consistency Principle",
+    "difficulty": "Medium",
+    "impact_score": 8.7,
+    "accent": "#2E4057",
+    "mechanism": "Asking cold visitors for a large commitment upfront triggers defensive resistance. Small low-friction 'yes' steps align self-identity and warm prospects naturally.",
+    "real_world_example": "Interactive calculators and 30-second diagnostic quizzes routinely convert 3–5× better than 'Book a 45-Minute Sales Call' cold buttons.",
+    "swipe_before": "Sign Up for Annual Consulting ($3,000)",
+    "swipe_after": "Step 1: Score your funnel in 60 seconds (Free) → Step 2: Get your custom 3-fix roadmap.",
+    "playbook_steps": [
+      "Break your primary conversion into a tiny helpful Step 1 under 60 seconds.",
+      "Tailor the next step dynamically using the answer they just gave you.",
+      "Never ask for sensitive details before proving initial usefulness."
+    ],
+    "ethics_guardrail": "Make Step 1 genuinely valuable even if the visitor never buys.",
+    "metric_to_track": "Visitor-to-Lead & Lead-to-Paid Conversion"
+  },
+  {
+    "id": "mk-008",
+    "name": "Charm vs. Prestige Pricing",
+    "category": "Pricing Psychology",
+    "trigger": "Subconscious Signal Parsing",
+    "difficulty": "Low",
+    "impact_score": 7.9,
+    "accent": "#B07D2B",
+    "mechanism": "Left-digit endings (.99 / 49) emphasize value and practicality, whereas crisp round numbers ($500 / $2,000) signal confidence, quality, and luxury craft.",
+    "real_world_example": "Mass e-commerce thrives on $29.99 items; executive coaching and luxury watches almost always use clean round prices.",
+    "swipe_before": "Executive Strategy Retreat: $4,997.95",
+    "swipe_after": "Executive Strategy Retreat: $5,000 (all-inclusive)",
+    "playbook_steps": [
+      "Match price formatting to your brand's core promise: discount/value vs. premium/trust.",
+      "Remove unnecessary '.00' decimals on clean round figures to reduce visual friction.",
+      "Test rounded vs. 9-ending prices only with identical copy and audience traffic."
+    ],
+    "ethics_guardrail": "Transparently display taxes and total fees upfront at checkout.",
+    "metric_to_track": "Conversion Rate by Price Format"
+  },
+  {
+    "id": "mk-009",
+    "name": "The Peak-End Rule",
+    "category": "Retention & Referral",
+    "trigger": "Memory Compression",
+    "difficulty": "Medium",
+    "impact_score": 9.1,
+    "accent": "#386641",
+    "mechanism": "Customers do not remember the average quality of every minute—they judge the entire experience by its single emotional peak and its final moment.",
+    "real_world_example": "Hotels handing out warm cookies at check-in or personalized farewell notes earn disproportionate 5-star reviews and referrals.",
+    "swipe_before": "Standard auto-receipt: 'Order #4821 complete.'",
+    "swipe_after": "Personal welcome note + unexpected quick-start bonus PDF + crisp 30-day check-in email.",
+    "playbook_steps": [
+      "Map your customer journey and pick one moment to turn into a memorable high point.",
+      "Upgrade the final goodbye (delivery box, offboarding recap, thank-you video) with genuine warmth.",
+      "Ask for a review or referral immediately after the peak moment—never during friction."
+    ],
+    "ethics_guardrail": "Deliver reliable fundamentals first; delight works best atop rock-solid core quality.",
+    "metric_to_track": "NPS, Review Rating & Organic Referral %"
+  },
+  {
+    "id": "mk-010",
+    "name": "IKEA Effect Co-Creation",
+    "category": "Product Marketing",
+    "trigger": "Effort Justification",
+    "difficulty": "Medium",
+    "impact_score": 8.5,
+    "accent": "#34568B",
+    "mechanism": "People assign disproportionately higher value and loyalty to things they partially customize, assemble, or co-design themselves.",
+    "real_world_example": "Build-your-own bundle builders, Notion template starters, and custom onboarding workspaces raise activation and retention dramatically.",
+    "swipe_before": "Here is your pre-built marketing plan.",
+    "swipe_after": "Pick your 3 priority goals below and we'll generate your tailored 30-day plan.",
+    "playbook_steps": [
+      "Give buyers 2–3 quick, rewarding customization choices early in onboarding.",
+      "Keep effort light and successful—frustration reverses the effect.",
+      "Celebrate the user's finished setup visually so ownership clicks immediately."
+    ],
+    "ethics_guardrail": "Avoid offloading tedious setup work; customize choices that genuinely improve fit.",
+    "metric_to_track": "Day-7 Activation & Retention Rate"
+  },
+  {
+    "id": "mk-011",
+    "name": "Two-Sided Persuasion",
+    "category": "Trust & Credibility",
+    "trigger": "Honesty Disarming",
+    "difficulty": "Low",
+    "impact_score": 8.6,
+    "accent": "#5B3E31",
+    "mechanism": "Acknowledging a genuine minor flaw or stating explicitly who your product is NOT for makes every remaining strength feel twice as credible.",
+    "real_world_example": "Avis's iconic 'We're #2. We try harder.' and Buckley's 'It tastes awful. And it works.' captured massive trust instantly.",
+    "swipe_before": "The perfect tool for every business on Earth!",
+    "swipe_after": "Not built for Fortune 500 procurement teams—engineered specifically for lean 2–20 person operators who want zero bloat.",
+    "playbook_steps": [
+      "Include a short 'Who This Is NOT For' box on your main sales page.",
+      "Turn one real constraint (small batches, focused feature set) into a deliberate advantage.",
+      "Track lead quality—mismatched inquiries drop while serious buyers convert faster."
+    ],
+    "ethics_guardrail": "Never manufacture fake humblebrags; state an authentic tradeoff clearly.",
+    "metric_to_track": "Qualified Lead Ratio & Churn Rate"
+  },
+  {
+    "id": "mk-012",
+    "name": "Endowment Trial Framing",
+    "category": "Retention & Trials",
+    "trigger": "Ownership Attachment",
+    "difficulty": "Medium",
+    "impact_score": 8.8,
+    "accent": "#2A6F97",
+    "mechanism": "Once someone uses an asset inside their daily routine and stores personal progress inside it, walking away feels like losing something they already own.",
+    "real_world_example": "Cloud storage and music apps let users build real archives during free tiers before introducing seamless upgrade prompts.",
+    "swipe_before": "Start a limited preview demo.",
+    "swipe_after": "Claim your personal workspace—everything you build stays yours for 14 full days.",
+    "playbook_steps": [
+      "Focus trial onboarding on importing real user data or creating one tangible deliverable fast.",
+      "Show a clear summary of saved assets and hours logged 48 hours before trial ends.",
+      "Send a graceful export option if they choose not to continue."
+    ],
+    "ethics_guardrail": "Never trap or hold customer data hostage to coerce renewals.",
+    "metric_to_track": "Trial-to-Paid Conversion %"
+  },
+  {
+    "id": "mk-013",
+    "name": "Contrast Principle Framing",
+    "category": "Sales Presentation",
+    "trigger": "Perceptual Contrast",
+    "difficulty": "Low",
+    "impact_score": 8.3,
+    "accent": "#7A2828",
+    "mechanism": "Presenting two items sequentially alters how strongly we perceive the second—just as lukewarm water feels hot after dipping a hand in ice.",
+    "real_world_example": "Real estate agents routinely show a slightly flawed home first so the target property right after sparkles unmistakably.",
+    "swipe_before": "Jump straight into showing our $250/mo plan features.",
+    "swipe_after": "First walk through the messy manual status quo (4 tools, 8 spreadsheets) → then reveal the single clean dashboard.",
+    "playbook_steps": [
+      "Always show the painful 'before' workflow right before demonstrating your solution.",
+      "Present full custom/premium pricing before optional add-ons so add-ons feel small.",
+      "Keep visual comparisons crisp with side-by-side columns."
+    ],
+    "ethics_guardrail": "Represent alternative workflows accurately without straw-manning competitors.",
+    "metric_to_track": "Add-On Attach Rate & Demo Win Rate"
+  },
+  {
+    "id": "mk-014",
+    "name": "Authority Borrowing",
+    "category": "Trust & Credibility",
+    "trigger": "Halo Transfer",
+    "difficulty": "Medium",
+    "impact_score": 8.5,
+    "accent": "#1D3557",
+    "mechanism": "Credibility transfers instantly when a trusted institution, recognized expert, or published study independently validates your core claim.",
+    "real_world_example": "Featuring peer-reviewed research citations, certified partner badges, or guest podcast appearances lowers skepticism immediately for new buyers.",
+    "swipe_before": "Our framework really boosts memory retention.",
+    "swipe_after": "Built around spaced-repetition findings published across 25+ cognitive psychology studies.",
+    "playbook_steps": [
+      "Cite reputable third-party research behind your method right inside marketing pages.",
+      "Collaborate on joint checklists, webinars, or co-branded guides with complementary leaders.",
+      "Display recognizable media/partner logos cleanly in muted monochrome."
+    ],
+    "ethics_guardrail": "Only reference studies accurately and affiliations you genuinely hold.",
+    "metric_to_track": "Cold-Traffic Conversion Lift"
+  },
+  {
+    "id": "mk-015",
+    "name": "Category Renaming",
+    "category": "Positioning",
+    "trigger": "Mental Bucket Reset",
+    "difficulty": "High",
+    "impact_score": 9.4,
+    "accent": "#3D5A45",
+    "mechanism": "If buyers slot you into a crowded commoditized label, they judge you solely on lowest price. Naming a sharp sub-category resets expectations entirely.",
+    "real_world_example": "Drift reframed 'live chat widget' into 'Conversational Marketing'; HubSpot pioneered 'Inbound Marketing'; YETI elevated 'cooler' into 'overbuilt outdoor vault.'",
+    "swipe_before": "We offer accounting services.",
+    "swipe_after": "We run Profit-Flow Intelligence for e-commerce founders.",
+    "playbook_steps": [
+      "Write down the boring commodity label buyers currently assign to your offer.",
+      "Name the old broken way, then coin a memorable 2–3 word phrase for your new outcome.",
+      "Reinforce the category consistently across headlines, talks, and comparison guides."
+    ],
+    "ethics_guardrail": "Back the new name with real structural differentiation—never pure buzzwords.",
+    "metric_to_track": "Branded Search Volume & Pricing Power"
+  },
+  {
+    "id": "mk-016",
+    "name": "Honest Scarcity & Cohort Caps",
+    "category": "Offer Design",
+    "trigger": "Procrastination Breaker",
+    "difficulty": "Low",
+    "impact_score": 8.6,
+    "accent": "#9E2A2B",
+    "mechanism": "Unlimited availability invites 'maybe next month.' Real capacity limits tied to quality protection turn passive interest into decisive action.",
+    "real_world_example": "Boutique studios accepting only 4 client slots per month maintain full calendars and strong referral waitlists.",
+    "swipe_before": "Contact us anytime to get started.",
+    "swipe_after": "We onboard 5 new clients each month so every build gets senior attention. 2 slots remain for January.",
+    "playbook_steps": [
+      "Cap enrollment strictly by genuine delivery hours, batch production, or seasonal inventory.",
+      "Open a clean waitlist once slots fill so demand rolls into next month automatically.",
+      "Publicly honor your cutoff date—credibility breaks instantly if you extend fake deadlines."
+    ],
+    "ethics_guardrail": "Never run looping evergreen countdown timers pretending to be real closing dates.",
+    "metric_to_track": "Decision Cycle Length (Days to Close)"
+  },
+  {
+    "id": "mk-017",
+    "name": "Pennies-a-Day Reframing",
+    "category": "Pricing Psychology",
+    "trigger": "Temporal Discounting",
+    "difficulty": "Low",
+    "impact_score": 8.0,
+    "accent": "#1E6091",
+    "mechanism": "Breaking an annual investment into a calm daily equivalent compares it effortlessly against minor everyday habits buyers barely notice.",
+    "real_world_example": "Productivity apps and fitness memberships reframe $360/year into '$0.99/day—less than half a morning tea.'",
+    "swipe_before": "Annual Membership: $365 upfront.",
+    "swipe_after": "Full Annual Access: $365/yr (just $1/day for daily briefs, templates & archive).",
+    "playbook_steps": [
+      "Display the real billed total prominently right alongside the daily breakdown.",
+      "Anchor the daily number to a realistic everyday benchmark your audience relates to.",
+      "Pair with a small discount for annual prepay to improve immediate cash flow."
+    ],
+    "ethics_guardrail": "Never hide the actual billed charge in fine print.",
+    "metric_to_track": "Annual vs. Monthly Plan Mix"
+  },
+  {
+    "id": "mk-018",
+    "name": "Double-Sided Referral Loop",
+    "category": "Viral Growth",
+    "trigger": "Reciprocal Generosity",
+    "difficulty": "Medium",
+    "impact_score": 9.1,
+    "accent": "#1B5E43",
+    "mechanism": "Single-sided rewards make referrers feel like paid salespeople. Rewarding both the sender AND their friend lets people share generously with zero awkwardness.",
+    "real_world_example": "Dropbox offered +500MB free storage to both referrer and invitee—driving 3,900% growth over 15 months with minimal ad spend.",
+    "swipe_before": "Earn $10 cash for every friend you refer.",
+    "swipe_after": "Give a friend 1 full month free—and automatically unlock 1 month free for yourself when they join.",
+    "playbook_steps": [
+      "Align the reward directly with core product value so referred users are high-intent.",
+      "Surface the referral invite immediately after a customer experiences a clear win.",
+      "Keep sharing 1-tap with pre-written friendly text."
+    ],
+    "ethics_guardrail": "Avoid spamming contacts automatically; let users choose exact friends manually.",
+    "metric_to_track": "Viral Coefficient (K-Factor) & Referral CAC"
+  },
+  {
+    "id": "mk-019",
+    "name": "Trojan Horse Free Tool",
+    "category": "Lead Generation",
+    "trigger": "Practical Utility",
+    "difficulty": "Medium",
+    "impact_score": 9.0,
+    "accent": "#2C3E50",
+    "mechanism": "Rather than renting attention endlessly with ads, build one lightweight interactive calculator, checker, or template people bookmark and link naturally.",
+    "real_world_example": "Shopify's free Business Name Generator and HubSpot's Website Grader generated millions of organic high-intent leads over years.",
+    "swipe_before": "Download our 40-page brochure.",
+    "swipe_after": "Use our free 30-second Profit Margin & Break-Even Calculator—no login needed.",
+    "playbook_steps": [
+      "Pick one quick math calculation or audit your target buyers already wrestle with weekly.",
+      "Give instant un-gated results, then offer to email a printable PDF report or next-step guide.",
+      "Share it inside relevant communities as a helpful utility—not a pitch."
+    ],
+    "ethics_guardrail": "Deliver accurate, genuinely useful calculations with clear assumptions.",
+    "metric_to_track": "Organic Backlinks & Lead Cost ($/lead)"
+  },
+  {
+    "id": "mk-020",
+    "name": "Default Option Engineering",
+    "category": "Conversion UX",
+    "trigger": "Status-Quo Bias",
+    "difficulty": "Low",
+    "impact_score": 8.2,
+    "accent": "#3A506B",
+    "mechanism": "Under mild uncertainty, most people stick with whichever sensible option is pre-selected by default.",
+    "real_world_example": "Automatic enrollment flipped retirement-plan participation from under 45% to over 85% without changing plan economics.",
+    "swipe_before": "Unselected blank toggle between monthly and annual billing.",
+    "swipe_after": "Annual plan pre-selected cleanly with exact savings badge and effortless switch to monthly.",
+    "playbook_steps": [
+      "Pre-select the most popular, genuinely best-value tier rather than forcing blank decisions.",
+      "Ensure switching away takes one obvious click—dark patterns erode lifetime trust.",
+      "Monitor cancellation and satisfaction metrics alongside uptake."
+    ],
+    "ethics_guardrail": "Never sneak unwanted paid add-ons into checkout carts.",
+    "metric_to_track": "Plan Uptake & Chargeback Rate"
+  },
+  {
+    "id": "mk-021",
+    "name": "Curiosity Gap + Value Headline",
+    "category": "Content & Email",
+    "trigger": "Information Gap",
+    "difficulty": "Low",
+    "impact_score": 8.1,
+    "accent": "#7F4F24",
+    "mechanism": "Opening a small gap between what the reader knows and what they want to know sparks irresistible curiosity—provided the promise stays credible.",
+    "real_world_example": "Newsletter subject lines like 'The one pricing rule Warren Buffett borrows from candy stores' beat generic 'Q4 Investing Update.'",
+    "swipe_before": "Weekly Marketing & Business Report #14",
+    "swipe_after": "Why the best-selling book on pricing leaves out one crucial rule",
+    "playbook_steps": [
+      "Pair one specific concrete noun with one unexpected contrast or missing piece.",
+      "Keep subject lines under 52 characters so mobile previews never clip the hook.",
+      "Track open rate together with read/reply rate to guarantee substance matches curiosity."
+    ],
+    "ethics_guardrail": "Zero clickbait: the first three lines must reward the click directly.",
+    "metric_to_track": "Email Open Rate & Click-to-Open Rate"
+  },
+  {
+    "id": "mk-022",
+    "name": "Status Quo Enemy Framing",
+    "category": "Brand Strategy",
+    "trigger": "Shared Adversary",
+    "difficulty": "Medium",
+    "impact_score": 8.7,
+    "accent": "#4E1D24",
+    "mechanism": "Uniting your audience against a frustrating outdated habit or broken industry norm builds instant belonging—far stronger than attacking individual rivals.",
+    "real_world_example": "Basecamp fought 'endless meeting chaos'; Stripe fought 'clunky legacy payment paperwork.'",
+    "swipe_before": "Modern reporting software with clean charts.",
+    "swipe_after": "End copy-paste Sunday spreadsheet nights forever.",
+    "playbook_steps": [
+      "Name the annoying silent enemy your audience complains about among peers.",
+      "Avoid insulting competitors by name; target the flawed old process instead.",
+      "Show a crisp visual of the enemy vs. your calmer new standard."
+    ],
+    "ethics_guardrail": "Critique real workflow flaws constructively without demonizing people.",
+    "metric_to_track": "Organic Shares & Brand Recall"
+  },
+  {
+    "id": "mk-023",
+    "name": "Bonus Stacking Over Discounting",
+    "category": "Offer Design",
+    "trigger": "Value Preservation",
+    "difficulty": "Low",
+    "impact_score": 8.9,
+    "accent": "#8C5A2B",
+    "mechanism": "Heavy discounting trains customers to wait for sales and shrinks brand prestige. Adding high-value, low-marginal-cost bonuses boosts perceived worth while holding price intact.",
+    "real_world_example": "Info-products and SaaS launches bundle quick-start templates, checklists, or onboarding reviews instead of slashing 40% off list price.",
+    "swipe_before": "50% Off Flash Sale—Only $100!",
+    "swipe_after": "Full price $200—includes the $90 Quick-Start Template Vault & 14-day setup checklist free this week.",
+    "playbook_steps": [
+      "Build 2–3 digital bonuses that directly solve the *next* obstacle buyers face after purchase.",
+      "Keep marginal fulfillment cost near zero so gross margin remains intact.",
+      "State the real standalone value of each bonus cleanly."
+    ],
+    "ethics_guardrail": "Bonuses must genuinely save time or solve a problem—never bloated filler PDFs.",
+    "metric_to_track": "Gross Margin % & Conversion Rate"
+  },
+  {
+    "id": "mk-024",
+    "name": "Behavioral Trigger Pairing",
+    "category": "Organic Growth",
+    "trigger": "Environmental Cue",
+    "difficulty": "Medium",
+    "impact_score": 8.3,
+    "accent": "#2A6041",
+    "mechanism": "Catchy slogans fade unless attached to a recurring moment in everyday life. Pairing your brand to a daily cue generates free mental reminders.",
+    "real_world_example": "Kit Kat tied itself to coffee breaks; Taco Tuesday claimed an entire weekday across millions of diners.",
+    "swipe_before": "Read our finance briefs whenever you have time.",
+    "swipe_after": "Every morning at 8:00 AM with your first coffee—3 minutes to sharpen your edge.",
+    "playbook_steps": [
+      "Pick one exact time, ritual, or calendar trigger your customer already experiences daily.",
+      "Deliver your content or reminder reliably on that exact beat.",
+      "Repeat the cue visually in headers and subject lines."
+    ],
+    "ethics_guardrail": "Respect attention; one crisp reliable touchpoint beats noisy constant pings.",
+    "metric_to_track": "Direct Return Traffic & Habit Streak %"
+  },
+  {
+    "id": "mk-025",
+    "name": "Practitioner Transparency (Build in Public)",
+    "category": "Content Marketing",
+    "trigger": "Authenticity Trust",
+    "difficulty": "Medium",
+    "impact_score": 8.4,
+    "accent": "#28536B",
+    "mechanism": "Sharing real lessons, revenue experiments, mistakes, and behind-the-scenes decisions turns cold spectators into invested fans rooting for your outcome.",
+    "real_world_example": "Indie software founders publishing monthly lessons and transparent design iterations attract loyal early customers without paid ads.",
+    "swipe_before": "Excited to announce our new v2.0 update!",
+    "swipe_after": "Last month's update flopped with 4% adoption. Here's the exact 3-line customer quote that changed how we rebuilt it:",
+    "playbook_steps": [
+      "Share one honest weekly log: what worked, what failed, and what you're testing next.",
+      "Lead with lessons applicable to the reader—not ego-driven bragging.",
+      "Archive logs publicly to compound SEO and credibility over time."
+    ],
+    "ethics_guardrail": "Only share metrics you are genuinely comfortable making public and protect client privacy.",
+    "metric_to_track": "Engagement Rate & Inbound Demo Requests"
+  },
+  {
+    "id": "mk-026",
+    "name": "The 'Good-Better-Best' Value Ladder",
+    "category": "Pricing Psychology",
+    "trigger": "Self-Selection Autonomy",
+    "difficulty": "Medium",
+    "impact_score": 9.2,
+    "accent": "#1B4332",
+    "mechanism": "A single take-it-or-leave-it price leaves money on the table from high-willingness buyers and prices out cautious beginners. Three clear tiers shift the question from 'Should I buy?' to 'Which tier fits me?'",
+    "real_world_example": "Cloud hosting, agencies, and coffee sizes routinely capture 25–40% higher revenue with clean Starter / Growth / Complete tiers.",
+    "swipe_before": "Flat fee: $500 package.",
+    "swipe_after": "Essential ($350)  |  Growth — Recommended ($650)  |  Executive Done-With-You ($1,400)",
+    "playbook_steps": [
+      "Fence tiers clearly around speed, customization, or access—not annoying arbitrary limits.",
+      "Name packages after outcomes or customer stages, never dull labels like 'Silver.'",
+      "Keep feature rows scannable (max 5–7 bullets per card)."
+    ],
+    "ethics_guardrail": "Even the lowest tier must solve the core problem with pride.",
+    "metric_to_track": "Blended Revenue Per Customer"
+  },
+  {
+    "id": "mk-027",
+    "name": "First-Purchase Tripwire",
+    "category": "Funnel Strategy",
+    "trigger": "Buyer Identity Shift",
+    "difficulty": "Medium",
+    "impact_score": 8.6,
+    "accent": "#A63D2F",
+    "mechanism": "Turning a prospect into a $9–$29 customer is exponentially harder than later turning that happy customer into a $290 buyer—because trust is already proven.",
+    "real_world_example": "Digital creators sell a razor-sharp $15 template pack that covers ad spend, then smoothly offer their full flagship system to delighted buyers.",
+    "swipe_before": "Cold Ad → $500 Course Checkout",
+    "swipe_after": "Cold Ad → $19 Ready-to-Use Toolkit (Instant Win) → Optional Flagship Upgrade",
+    "playbook_steps": [
+      "Carve out one standalone, instantly useful slice of your main solution.",
+      "Price it gently enough to be an effortless impulse test ($9–$29).",
+      "Over-deliver wildly on the first purchase so upgrades happen organically."
+    ],
+    "ethics_guardrail": "Ensure the tripwire feels complete on its own—never crippled bait.",
+    "metric_to_track": "Customer Acquisition Payback Time"
+  },
+  {
+    "id": "mk-028",
+    "name": "Hyper-Targeted Comparison Pages",
+    "category": "SEO & Demand Capture",
+    "trigger": "Decision-Moment Intent",
+    "difficulty": "Medium",
+    "impact_score": 8.8,
+    "accent": "#2F4858",
+    "mechanism": "Buyers searching '[Brand A] vs [Brand B]' or '[Brand A] alternatives' are holding their card out right now. Fair, balanced comparison pages win high-intent buyers.",
+    "real_world_example": "Fast-growing SaaS companies capture massive organic revenue with transparent comparison tables acknowledging where rivals excel too.",
+    "swipe_before": "Generic blog post: 'Top 10 Tips for Productivity'",
+    "swipe_after": "Honest Guide: Tool A vs. Tool B — Which Fits Lean Teams Better in 2026?",
+    "playbook_steps": [
+      "List top 5 alternatives or manual workarounds prospects compare against you.",
+      "Include an honest 'When to choose the other option' summary to build instant authority.",
+      "Update facts and pricing dates quarterly."
+    ],
+    "ethics_guardrail": "Stay strictly factual and fair; distorting rival features backfires immediately.",
+    "metric_to_track": "Bottom-of-Funnel Organic Conversion Rate"
+  },
+  {
+    "id": "mk-029",
+    "name": "Visual 'Before / After' Bridge",
+    "category": "Ad Creative",
+    "trigger": "Mental Simulation",
+    "difficulty": "Low",
+    "impact_score": 8.9,
+    "accent": "#BC4749",
+    "mechanism": "The human brain processes side-by-side visual contrast in under 150 milliseconds—far faster than reading four paragraphs of feature specs.",
+    "real_world_example": "Design tools, organizers, and financial dashboards routinely double click-throughs by showing a cluttered mess beside a serene organized screen.",
+    "swipe_before": "Our app features automated categorization and PDF exports.",
+    "swipe_after": "Split graphic: Left '14 open tabs & manual Friday math' → Right 'One calm 8:00 AM visual report.'",
+    "playbook_steps": [
+      "Capture a genuine visual of the chaotic old state versus your calm new result.",
+      "Keep text overlays under 6 words per side for mobile thumb-stop power.",
+      "Follow directly with a 1-sentence bridge explaining how you cross the gap."
+    ],
+    "ethics_guardrail": "Avoid doctored or exaggerated before/after visuals.",
+    "metric_to_track": "Ad Thumb-Stop Rate & CTR"
+  },
+  {
+    "id": "mk-030",
+    "name": "The Founder's Personal Signature",
+    "category": "Email & Retention",
+    "trigger": "Human Accountability",
+    "difficulty": "Low",
+    "impact_score": 8.0,
+    "accent": "#3C2F2F",
+    "mechanism": "Messages arriving from a named real person with a crisp plain-text note outperform glossy corporate newsletters because readers feel a direct human connection.",
+    "real_world_example": "Software startups sending a simple 3-line welcome note asking 'What prompted you to try this today?' collect goldmine customer research and reply rates over 25%.",
+    "swipe_before": "From: noreply@company.com — Welcome to our ecosystem!",
+    "swipe_after": "Quick question: What's the #1 goal you're hoping to unlock this week? Hit reply—I read every answer.",
+    "playbook_steps": [
+      "Replace 'noreply@' addresses with a real monitored inbox.",
+      "Send a plain, zero-banner welcome email containing exactly one open question.",
+      "Tag replies to feed directly into future product copy and headlines."
+    ],
+    "ethics_guardrail": "Actually read and reply thoughtfully—never fake personal emails you ignore.",
+    "metric_to_track": "Email Reply Rate & Customer Insights Logged"
+  },
+  {
+    "id": "mk-031",
+    "name": "Zero-Friction FAQ Objection Handling",
+    "category": "Conversion UX",
+    "trigger": "Cognitive Ease",
+    "difficulty": "Low",
+    "impact_score": 8.2,
+    "accent": "#486B5A",
+    "mechanism": "Every unanswered hesitation right before checkout quietly drops conversion. Crisp, blunt FAQs answer unspoken doubts before the visitor leaves.",
+    "real_world_example": "Adding 4 blunt questions addressing setup time, cancellation ease, data privacy, and support response time routinely lifts checkout completion 10–18%.",
+    "swipe_before": "Generic FAQ: 'What is your mission statement?'",
+    "swipe_after": "Direct FAQ: 'Can I cancel in 2 clicks without calling anyone?' → 'Yes, straight from Settings—no emails required.'",
+    "playbook_steps": [
+      "Harvest the top 5 skeptical questions from sales calls, DMs, and support tickets.",
+      "Answer each in under 2 honest sentences right above the final call-to-action.",
+      "Include one question about who might NOT benefit yet."
+    ],
+    "ethics_guardrail": "Answer plainly without burying caveats in legal phrasing.",
+    "metric_to_track": "Checkout Abandonment Rate"
+  },
+  {
+    "id": "mk-032",
+    "name": "Social-Currency Shareable Cards",
+    "category": "Viral Growth",
+    "trigger": "Identity Expression",
+    "difficulty": "Medium",
+    "impact_score": 8.7,
+    "accent": "#B07D2B",
+    "mechanism": "People rarely paste plain text links into chats—they love sharing crisp, gorgeous visual summary cards that make them look thoughtful, sharp, and helpful to peers.",
+    "real_world_example": "Spotify Wrapped and sleek 1-square infographic summaries drive enormous free distribution every time users post them proudly.",
+    "swipe_before": "Long unformatted wall of blog text.",
+    "swipe_after": "Downloadable 1080×1080 editorial visual card summarizing the 3 core takeaways with subtle watermark attribution.",
+    "playbook_steps": [
+      "Auto-generate a clean branded visual card for every report or key insight.",
+      "Keep typography legible on phones at thumbnail size.",
+      "Include subtle domain/repo attribution in the footer so every share carries free brand reach."
+    ],
+    "ethics_guardrail": "Keep branding tasteful so the visual remains genuinely worth sharing.",
+    "metric_to_track": "Image Saves, Reposts & Direct Referral Clicks"
+  },
+  {
+    "id": "mk-033",
+    "name": "Milestone Surprise Rewards",
+    "category": "Retention & Loyalty",
+    "trigger": "Random Positive Reinforcement",
+    "difficulty": "Low",
+    "impact_score": 8.3,
+    "accent": "#5C6B73",
+    "mechanism": "Unannounced thank-you gifts delivered after loyalty milestones feel ten times warmer than predictable points formulas.",
+    "real_world_example": "Sending a free bonus workbook after a subscriber's 30th day or a small handwritten voucher on a client's 3rd order fuels enduring loyalty.",
+    "swipe_before": "Spend $500 more to earn 12 points.",
+    "swipe_after": "Surprise note: You've hit 30 days with us—here's an unlocked bonus pack on the house.",
+    "playbook_steps": [
+      "Identify 1–2 loyalty milestones where churn normally begins to tick up.",
+      "Automate a thoughtful small surprise gift right ahead of that drop-off point.",
+      "Never over-promise it on the sales page so it stays genuinely delightful."
+    ],
+    "ethics_guardrail": "Reward authentic loyalty transparently with zero strings attached.",
+    "metric_to_track": "90-Day Retention & LTV"
+  },
+  {
+    "id": "mk-034",
+    "name": "Story-First Case Breakdowns",
+    "category": "Sales Content",
+    "trigger": "Narrative Transportation",
+    "difficulty": "Medium",
+    "impact_score": 8.8,
+    "accent": "#1E6F5C",
+    "mechanism": "Pure bullet points trigger skepticism; concise Problem → Twist → Execution → Result stories immerse readers emotionally and stick in memory far longer.",
+    "real_world_example": "Replacing feature lists with 3-minute customer teardown stories lifts sales-call readiness dramatically.",
+    "swipe_before": "Client Testimonial: 'Very responsive team and great results.'",
+    "swipe_after": "Case Breakdown: How a 4-person distributor cut dead stock 28% in 45 days using one weekly reorder alert.",
+    "playbook_steps": [
+      "Structure every case study into 4 clean beats: Starting Pain, Insight, Exact Action, Measured Result.",
+      "Include one tiny unexpected obstacle faced along the way to boost believability.",
+      "Reuse the same breakdown as a PDF slide, email, and social card."
+    ],
+    "ethics_guardrail": "Get written permission before publishing identifiable client results.",
+    "metric_to_track": "Case Study Read Time & Inbound Inquiries"
+  },
+  {
+    "id": "mk-035",
+    "name": "Strategic Partnership Swaps",
+    "category": "Distribution",
+    "trigger": "Borrowed Trust",
+    "difficulty": "Medium",
+    "impact_score": 9.0,
+    "accent": "#2C3539",
+    "mechanism": "Instead of building an audience from zero alone, partner with non-competing creators or businesses already trusted by your exact customer.",
+    "real_world_example": "A wedding photographer bundling a recommended florist guide—or two complementary newsletters swapping curated Sunday shoutouts.",
+    "swipe_before": "Paying high CPMs for cold social ads.",
+    "swipe_after": "Co-hosted workshop & curated resource swap with 3 non-competing peers serving the same audience.",
+    "playbook_steps": [
+      "List 10 businesses serving the exact customer immediately before or after your step.",
+      "Propose a win-win tiny collaboration first (guest tip, checklist swap, bundle perk).",
+      "Track referred conversions with a unique link so partners see real value."
+    ],
+    "ethics_guardrail": "Only partner with brands whose quality matches your own reputation.",
+    "metric_to_track": "Partner Referral Revenue & Effective CAC"
+  },
+  {
+    "id": "mk-036",
+    "name": "The Rule of One",
+    "category": "Direct Response",
+    "trigger": "Processing Fluency",
+    "difficulty": "Low",
+    "impact_score": 9.1,
+    "accent": "#1B5E43",
+    "mechanism": "Every extra offer, link, or competing headline divides cognitive energy and crushes response rates. Focus each message on One Reader, One Big Idea, One Promise, and One Action.",
+    "real_world_example": "Single-CTA emails routinely outperform multi-link 'roundup' sales emails by 200%+ on primary conversion goals.",
+    "swipe_before": "Read our blog, follow us on 4 platforms, book a demo, or check our jobs page!",
+    "swipe_after": "One calm focus: Download today's 1-page pricing audit checklist →",
+    "playbook_steps": [
+      "Pick one primary conversion goal before writing a single word of any campaign.",
+      "Remove every distracting sidebar link or secondary offer competing for clicks.",
+      "Read the draft aloud and delete anything unrelated to that single promise."
+    ],
+    "ethics_guardrail": "Respect reader time by keeping every single-focus page crisp and substantive.",
+    "metric_to_track": "Single-Goal Click-Through & Completion Rate"
+  }
+]

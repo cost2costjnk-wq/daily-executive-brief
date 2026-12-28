@@ -1,0 +1,86 @@
+{
+  "edition_number": 6,
+  "date": "2026-12-27",
+  "language": "English",
+  "language_code": "en",
+  "timezone": "Asia/Kathmandu",
+  "schedule": "8:00 AM NPT Daily (02:15 UTC)",
+  "generated_at_npt": "2026-12-28 20:03 NPT",
+  "cycles": {
+    "books": 1,
+    "marketing": 1,
+    "capital": 1
+  },
+  "catalog_sizes": {
+    "books": 36,
+    "marketing": 36,
+    "capital": 36
+  },
+  "used_counts": {
+    "books": 6,
+    "marketing": 6,
+    "capital": 6
+  },
+  "book": {
+    "id": "bk-006",
+    "title": "Thinking, Fast and Slow",
+    "author": "Daniel Kahneman",
+    "year": 2011,
+    "category": "Decision Science",
+    "reading_time": "10 hr",
+    "accent": "#5B3E31",
+    "thesis": "Two mental systems steer every judgment: fast, intuitive System 1 and slow, analytical System 2—and systematic biases predictably fool even experts.",
+    "pillars": [
+      {
+        "title": "Loss Aversion",
+        "detail": "Losses feel roughly twice as painful as equivalent gains feel good, heavily shaping pricing and investing errors."
+      },
+      {
+        "title": "Anchoring Bias",
+        "detail": "The first number seen silently pulls every subsequent estimate, even when the anchor is irrelevant."
+      },
+      {
+        "title": "Base-Rate Neglect",
+        "detail": "Vivid stories distract us from statistical probabilities; always check the outside view before betting big."
+      }
+    ],
+    "key_idea": "What you see is all there is—unless you deliberately pause and invite outside data.",
+    "daily_action": "Before one big decision today, write down the base-rate success odds for similar attempts made by others.",
+    "decision_context": "Best before major investments, hires, or product launches."
+  },
+  "marketing": {
+    "id": "mk-006",
+    "name": "Zeigarnik Open Loop",
+    "category": "Content & Email",
+    "trigger": "Incomplete Task Tension",
+    "difficulty": "Low",
+    "impact_score": 8.4,
+    "accent": "#4A4E69",
+    "mechanism": "The brain keeps unfinished patterns and unanswered questions active in working memory, pulling readers smoothly into the next paragraph, email, or episode.",
+    "real_world_example": "Checklist progress bars ('Your profile is 60% complete') drive far higher completion than blank prompts.",
+    "swipe_before": "Read our weekly marketing tips newsletter.",
+    "swipe_after": "3 pricing leaks hurt small shops—#2 cost one bakery $1,400 last quarter. Here's how to spot it:",
+    "playbook_steps": [
+      "Open emails or articles with a concrete unfinished observation or numbered checklist.",
+      "Add progress indicators to onboarding, quizzes, and multi-step forms.",
+      "Always close the loop cleanly so trust compounds rather than feeling clickbaity."
+    ],
+    "ethics_guardrail": "Always pay off the promised answer generously inside the same piece.",
+    "metric_to_track": "Email Open Rate & Scroll Depth"
+  },
+  "capital": {
+    "id": "cp-006",
+    "name": "Early-Payment Supplier Discount Capture",
+    "category": "Working Capital",
+    "risk_tier": "Conservative",
+    "risk_score": 2,
+    "liquidity": "High (20-day cycle)",
+    "time_horizon": "Short-term cycles",
+    "annual_rate_pct": 18.0,
+    "accent": "#1E6F5C",
+    "core_mechanism": "In B2B trade, terms like '2/10 Net 30' mean a 2% discount for paying 20 days early—annualized, using your cash to capture that discount yields roughly 36% simple (conservative blended ~18% across real cycles).",
+    "why_money_grows": "Your cash reserve buys guaranteed discounts from suppliers you already trust with zero stock-market volatility.",
+    "risk_controls": "Never deplete core payroll or emergency cash to prepay slow-moving inventory; prioritize fast-turnover staples.",
+    "first_step": "Ask your top two reliable suppliers whether they offer a 1.5–3% discount for immediate bank settlement."
+  }
+}

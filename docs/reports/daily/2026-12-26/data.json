@@ -1,0 +1,86 @@
+{
+  "edition_number": 5,
+  "date": "2026-12-26",
+  "language": "English",
+  "language_code": "en",
+  "timezone": "Asia/Kathmandu",
+  "schedule": "8:00 AM NPT Daily (02:15 UTC)",
+  "generated_at_npt": "2026-12-28 20:03 NPT",
+  "cycles": {
+    "books": 1,
+    "marketing": 1,
+    "capital": 1
+  },
+  "catalog_sizes": {
+    "books": 36,
+    "marketing": 36,
+    "capital": 36
+  },
+  "used_counts": {
+    "books": 5,
+    "marketing": 5,
+    "capital": 5
+  },
+  "book": {
+    "id": "bk-005",
+    "title": "Zero to One",
+    "author": "Peter Thiel & Blake Masters",
+    "year": 2014,
+    "category": "Strategy & Ventures",
+    "reading_time": "5 hr",
+    "accent": "#2E4057",
+    "thesis": "Copying what works moves the world from 1 to n. Building something genuinely new creates 0 to 1 value—and durable profits require escaping commodity competition.",
+    "pillars": [
+      {
+        "title": "Seek Secrets",
+        "detail": "Every breakout venture starts with a non-obvious truth about customers, tech, or distribution others dismiss."
+      },
+      {
+        "title": "Start With a Small Monopoly",
+        "detail": "Dominate a tight niche first, then expand concentrically rather than fighting everyone from day one."
+      },
+      {
+        "title": "Distribution Matches Product",
+        "detail": "Superior engineering rarely sells itself; customer acquisition economics must be designed into the model."
+      }
+    ],
+    "key_idea": "Competition erodes margins; differentiated monopoly power funds long-term innovation.",
+    "daily_action": "List one belief about your industry that almost everyone repeats, and ask what opposite angle might actually be true.",
+    "decision_context": "Best when evaluating new business ideas or pricing power."
+  },
+  "marketing": {
+    "id": "mk-005",
+    "name": "Reverse-Risk Guarantee",
+    "category": "Offer Design",
+    "trigger": "Risk Removal",
+    "difficulty": "Medium",
+    "impact_score": 9.3,
+    "accent": "#234E70",
+    "mechanism": "Most stalled deals are not caused by disbelief in the upside—they stall because the buyer fears looking foolish if it fails. Moving the risk onto the seller removes friction.",
+    "real_world_example": "Zappos eliminated online shoe-sizing fear with free shipping and 365-day free returns, unlocking explosive repeat trust.",
+    "swipe_before": "All sales final. Contact support with any issues.",
+    "swipe_after": "30-Day Proof Guarantee: If you don't save at least 5 hours in month one, email one line for a full refund.",
+    "playbook_steps": [
+      "Ask 5 hesitant prospects what single worst-case outcome stopped them from buying.",
+      "Design a crisp, conditional guarantee directly neutralising that exact fear.",
+      "Track refund rate separately from net revenue lift—conversions almost always dwarf refunds."
+    ],
+    "ethics_guardrail": "Honor guarantees promptly and cheerfully with zero hoops or awkward calls.",
+    "metric_to_track": "Net Revenue After Refunds"
+  },
+  "capital": {
+    "id": "cp-005",
+    "name": "Automated Profit-First Split",
+    "category": "Business Cash Flow",
+    "risk_tier": "Conservative",
+    "risk_score": 2,
+    "liquidity": "High",
+    "time_horizon": "Immediate–Ongoing",
+    "annual_rate_pct": 9.0,
+    "accent": "#8C5A2B",
+    "core_mechanism": "Every time business revenue lands, automatically route fixed percentages into separate accounts: Profit/Capital Reserve, Tax, Owner Pay, and Operating Expenses.",
+    "why_money_grows": "Removes leftover-cash drift; accumulated Profit Reserve steadily fuels inventory discounts, equipment upgrades, or passive investments.",
+    "risk_controls": "Keep tax reserves completely untouched in safe liquid yield accounts so deadlines never force expensive borrowing.",
+    "first_step": "Open one dedicated separate savings account labeled 'Capital Reserve' and route 5–10% of every incoming invoice there first."
+  }
+}

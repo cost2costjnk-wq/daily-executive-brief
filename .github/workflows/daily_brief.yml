@@ -1,0 +1,106 @@
+name: Daily Executive Brief (8:00 AM NPT)
+
+on:
+  schedule:
+    # 02:15 UTC = 08:00 AM Nepal Time (Asia/Kathmandu, UTC+5:45)
+    - cron: '15 2 * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Generation mode'
+        required: true
+        default: 'daily'
+        type: choice
+        options:
+          - daily
+          - weekly
+          - both
+          - rebuild-archive
+      book_title:
+        description: 'Optional custom book title override'
+        required: false
+        default: ''
+        type: string
+      force:
+        description: 'Regenerate existing date edition if already present'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      TZ: Asia/Kathmandu
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install optional Python fallback (Pillow)
+        run: python3 -m pip install --upgrade pip && pip install -r requirements.txt
+
+      - name: Verify headless Chrome for PDF and PNG card rendering
+        run: |
+          if ! command -v google-chrome >/dev/null 2>&1 && ! command -v chromium-browser >/dev/null 2>&1; then
+            sudo apt-get update -qq
+            sudo apt-get install -y --no-install-recommends chromium-browser fonts-liberation fonts-dejavu-core
+          fi
+          command -v google-chrome || command -v chromium-browser || true
+
+      - name: Run report generator
+        run: |
+          MODE="${{ github.event.inputs.mode || 'daily' }}"
+          TITLE="${{ github.event.inputs.book_title || '' }}"
+          FORCE="${{ github.event.inputs.force || 'false' }}"
+          DATE_NPT="$(TZ=Asia/Kathmandu date +%Y-%m-%d)"
+
+          ARGS=(--mode "$MODE" --date "$DATE_NPT")
+          if [ -n "$TITLE" ]; then
+            ARGS+=(--book-title "$TITLE")
+          fi
+          if [ "$FORCE" = "true" ]; then
+            ARGS+=(--force)
+          fi
+
+          python3 -m src.generate_report "${ARGS[@]}"
+
+      - name: Run unit tests
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Upload generated PDF and PNG artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: daily-ledger-${{ github.run_number }}
+          path: |
+            reports/daily/*/report.pdf
+            reports/daily/*/*.png
+            reports/weekly/*/weekly-recap.pdf
+            reports/weekly/*/*.png
+          retention-days: 30
+          if-no-files-found: warn
+
+      - name: Commit and push updated reports, history, and archive
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports/ docs/ state/history.json uploads/
+          if git diff --staged --quiet; then
+            echo "No new changes to commit."
+          else
+            DATE_NPT="$(TZ=Asia/Kathmandu date +%Y-%m-%d)"
+            git commit -m "chore(brief): publish ${DATE_NPT} edition (8:00 AM NPT)"
+            git push
+          fi

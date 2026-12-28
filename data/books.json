@@ -1,0 +1,650 @@
+[
+  {
+    "id": "bk-001",
+    "title": "The Psychology of Money",
+    "author": "Morgan Housel",
+    "year": 2020,
+    "category": "Wealth & Behavior",
+    "reading_time": "6 hr",
+    "accent": "#1B5E43",
+    "thesis": "Doing well with money has little to do with spreadsheets and far more to do with how you behave, stay patient, and manage ego and fear.",
+    "pillars": [
+      {"title": "Compounding Needs Time", "detail": "Most extraordinary wealth is built slowly through uninterrupted decades, not clever one-year bets."},
+      {"title": "Getting vs. Staying Wealthy", "detail": "Making money requires optimism and risk-taking; keeping money requires humility and a margin of safety."},
+      {"title": "Wealth Is What You Don't See", "detail": "Real wealth is unspent options and flexibility—not visible status purchases that drain future compounding."}
+    ],
+    "key_idea": "Controlling your time is the highest dividend money pays.",
+    "daily_action": "Write down one recurring expense you keep mainly for appearance and calculate its 10-year compounded value at 8% annual return.",
+    "decision_context": "Best when tempted by hype, rapid speculation, or lifestyle inflation."
+  },
+  {
+    "id": "bk-002",
+    "title": "Influence: The Psychology of Persuasion",
+    "author": "Robert Cialdini",
+    "year": 1984,
+    "category": "Marketing & Psychology",
+    "reading_time": "7 hr",
+    "accent": "#A63D2F",
+    "thesis": "Human brains rely on mental shortcuts to decide quickly. Ethical communicators align their offers with seven predictable persuasion levers.",
+    "pillars": [
+      {"title": "Reciprocity First", "detail": "Give genuine, disproportionate value before making a request; people naturally feel drawn to return the favor."},
+      {"title": "Social Proof & Consensus", "detail": "When uncertain, buyers mirror peers who look most similar to themselves and show verifiable outcomes."},
+      {"title": "Commitment & Consistency", "detail": "Small voluntary agreements create identity alignment, making larger follow-through far more likely."}
+    ],
+    "key_idea": "People decide emotionally using trusted cues, then justify rationally with facts.",
+    "daily_action": "Add one peer-specific proof point (role, city, or concrete result) right beside your primary call-to-action.",
+    "decision_context": "Best when designing landing pages, proposals, or sales conversations."
+  },
+  {
+    "id": "bk-003",
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "year": 2018,
+    "category": "Execution & Systems",
+    "reading_time": "6 hr",
+    "accent": "#234E70",
+    "thesis": "You do not rise to the level of your goals; you fall to the level of your systems. Tiny 1% improvements compound into remarkable results.",
+    "pillars": [
+      {"title": "Design the Environment", "detail": "Make good cues obvious and frictionless; hide distractions so willpower is rarely required."},
+      {"title": "Identity-Based Habits", "detail": "Every small action casts a vote for the type of operator, investor, or builder you want to become."},
+      {"title": "Two-Minute Rule", "detail": "Shrink any intimidating habit until it takes under two minutes to start; consistency precedes intensity."}
+    ],
+    "key_idea": "Goals determine direction, but systems determine progress.",
+    "daily_action": "Remove one friction step from your highest-leverage morning habit tonight so tomorrow starts effortlessly.",
+    "decision_context": "Best when building consistent publishing, investing, or learning routines."
+  },
+  {
+    "id": "bk-004",
+    "title": "Positioning: The Battle for Your Mind",
+    "author": "Al Ries & Jack Trout",
+    "year": 1981,
+    "category": "Brand Strategy",
+    "reading_time": "5 hr",
+    "accent": "#8C5A2B",
+    "thesis": "Marketing battles are not fought over products in stores, but over owning a distinct, simple slot inside the prospect's mind.",
+    "pillars": [
+      {"title": "Be First or Create a Category", "detail": "It is far easier to lead a narrow new category than to outspend the leader in a crowded one."},
+      {"title": "Own One Word", "detail": "Sharp brands sacrifice broad appeal to own a single unmistakable attribute customers recall instantly."},
+      {"title": "Reposition the Competitor", "detail": "Frame what rivals stand for in a way that turns their default strength into a drawback for your target niche."}
+    ],
+    "key_idea": "The best message is an oversimplified truth anchored to what the buyer already knows.",
+    "daily_action": "Rewrite your headline in under 10 words naming exactly who it is for and why it is the only obvious pick.",
+    "decision_context": "Best when your product feels overlooked in a noisy market."
+  },
+  {
+    "id": "bk-005",
+    "title": "Zero to One",
+    "author": "Peter Thiel & Blake Masters",
+    "year": 2014,
+    "category": "Strategy & Ventures",
+    "reading_time": "5 hr",
+    "accent": "#2E4057",
+    "thesis": "Copying what works moves the world from 1 to n. Building something genuinely new creates 0 to 1 value—and durable profits require escaping commodity competition.",
+    "pillars": [
+      {"title": "Seek Secrets", "detail": "Every breakout venture starts with a non-obvious truth about customers, tech, or distribution others dismiss."},
+      {"title": "Start With a Small Monopoly", "detail": "Dominate a tight niche first, then expand concentrically rather than fighting everyone from day one."},
+      {"title": "Distribution Matches Product", "detail": "Superior engineering rarely sells itself; customer acquisition economics must be designed into the model."}
+    ],
+    "key_idea": "Competition erodes margins; differentiated monopoly power funds long-term innovation.",
+    "daily_action": "List one belief about your industry that almost everyone repeats, and ask what opposite angle might actually be true.",
+    "decision_context": "Best when evaluating new business ideas or pricing power."
+  },
+  {
+    "id": "bk-006",
+    "title": "Thinking, Fast and Slow",
+    "author": "Daniel Kahneman",
+    "year": 2011,
+    "category": "Decision Science",
+    "reading_time": "10 hr",
+    "accent": "#5B3E31",
+    "thesis": "Two mental systems steer every judgment: fast, intuitive System 1 and slow, analytical System 2—and systematic biases predictably fool even experts.",
+    "pillars": [
+      {"title": "Loss Aversion", "detail": "Losses feel roughly twice as painful as equivalent gains feel good, heavily shaping pricing and investing errors."},
+      {"title": "Anchoring Bias", "detail": "The first number seen silently pulls every subsequent estimate, even when the anchor is irrelevant."},
+      {"title": "Base-Rate Neglect", "detail": "Vivid stories distract us from statistical probabilities; always check the outside view before betting big."}
+    ],
+    "key_idea": "What you see is all there is—unless you deliberately pause and invite outside data.",
+    "daily_action": "Before one big decision today, write down the base-rate success odds for similar attempts made by others.",
+    "decision_context": "Best before major investments, hires, or product launches."
+  },
+  {
+    "id": "bk-007",
+    "title": "Made to Stick",
+    "author": "Chip Heath & Dan Heath",
+    "year": 2007,
+    "category": "Communication & Copy",
+    "reading_time": "6 hr",
+    "accent": "#B07D2B",
+    "thesis": "Ideas survive and spread when they follow the SUCCESs checklist: Simple, Unexpected, Concrete, Credible, Emotional, and Story-driven.",
+    "pillars": [
+      {"title": "Curse of Knowledge", "detail": "Experts use abstract jargon because they already know the context; listeners need vivid, sensory language."},
+      {"title": "Break the Pattern", "detail": "Surprise captures attention, then curiosity keeps it open until your insight closes the gap."},
+      {"title": "Make Stats Tangible", "detail": "Scale giant figures down to human-sized comparisons people can picture immediately."}
+    ],
+    "key_idea": "If your message tries to say three things, it usually says none of them.",
+    "daily_action": "Cut your next pitch or post down to one single core takeaway illustrated by one concrete 20-second example.",
+    "decision_context": "Best when writing marketing copy, sales decks, or executive memos."
+  },
+  {
+    "id": "bk-008",
+    "title": "The Intelligent Investor",
+    "author": "Benjamin Graham",
+    "year": 1949,
+    "category": "Investing & Capital",
+    "reading_time": "11 hr",
+    "accent": "#1B4332",
+    "thesis": "Intelligent investing separates calm business analysis from emotional market swings—anchored by an ironclad Margin of Safety.",
+    "pillars": [
+      {"title": "Mr. Market Metaphor", "detail": "Daily prices behave like a manic partner offering quotes; you only have to trade when the price favors you."},
+      {"title": "Margin of Safety", "detail": "Pay meaningfully below conservative intrinsic value so ordinary mistakes do not permanently impair capital."},
+      {"title": "Investor vs. Speculator", "detail": "Investors demand principal safety and satisfactory return; speculators bet purely on someone paying more next."}
+    ],
+    "key_idea": "The investor's chief problem—and worst enemy—is likely to be himself.",
+    "daily_action": "Write a 3-line investment thesis for one holding you own, stating explicitly what would prove you wrong.",
+    "decision_context": "Best during market volatility or when reviewing asset allocations."
+  },
+  {
+    "id": "bk-009",
+    "title": "Contagious: Why Things Catch On",
+    "author": "Jonah Berger",
+    "year": 2013,
+    "category": "Viral Marketing",
+    "reading_time": "5 hr",
+    "accent": "#9E2A2B",
+    "thesis": "Word of mouth outperforms paid ads—and sharing is engineered through six STEPPS: Social Currency, Triggers, Emotion, Public, Practical Value, and Stories.",
+    "pillars": [
+      {"title": "Social Currency", "detail": "People share content that makes them look sharp, informed, or ahead of the curve to friends and peers."},
+      {"title": "Everyday Triggers", "detail": "Tie your product or idea to a frequent environmental cue so it pops into mind repeatedly without ad spend."},
+      {"title": "Trojan Horse Stories", "detail": "Embed your brand inside a story so people cannot retell the lesson without mentioning you."}
+    ],
+    "key_idea": "Top-of-mind drives tip-of-tongue.",
+    "daily_action": "Brainstorm one daily cue (morning coffee, Monday meeting, payday) you can attach your offer to in content.",
+    "decision_context": "Best when designing referral loops, social campaigns, or organic launches."
+  },
+  {
+    "id": "bk-010",
+    "title": "Never Split the Difference",
+    "author": "Chris Voss",
+    "year": 2016,
+    "category": "Negotiation & Sales",
+    "reading_time": "6 hr",
+    "accent": "#2C3E50",
+    "thesis": "Negotiation is not a math contest—it is an emotional discovery process built on tactical empathy, calibrated questions, and calm silence.",
+    "pillars": [
+      {"title": "Label Emotions", "detail": "Naming the other side's concern ('It sounds like timing feels tight') lowers defensiveness faster than arguing."},
+      {"title": "Calibrated 'How' & 'What'", "detail": "Ask 'How am I supposed to do that?' to invite the counterparty to solve your constraint collaboratively."},
+      {"title": "Welcome 'No'", "detail": "Giving people permission to say 'no' makes them feel safe and unlocks honest dialogue."}
+    ],
+    "key_idea": "He who has learned to disagree without being disagreeable has discovered the most valuable secret of negotiation.",
+    "daily_action": "Practice one mirror (repeat the last 1–3 key words calmly) plus a 4-second pause in a conversation today.",
+    "decision_context": "Best before pricing talks, vendor renewals, or partnership deals."
+  },
+  {
+    "id": "bk-011",
+    "title": "The Lean Startup",
+    "author": "Eric Ries",
+    "year": 2011,
+    "category": "Product & Execution",
+    "reading_time": "6 hr",
+    "accent": "#34568B",
+    "thesis": "Startups waste most capital building things nobody wants. Rapid Build-Measure-Learn loops turn assumptions into validated learning fast.",
+    "pillars": [
+      {"title": "Minimum Viable Product", "detail": "Launch the smallest real test that answers your riskiest demand hypothesis—not a stripped-down dream product."},
+      {"title": "Actionable vs. Vanity Metrics", "detail": "Ignore raw pageviews; track cohort retention, paid conversion, and referral rate that reflect real value."},
+      {"title": "Pivot or Persevere", "detail": "Set objective experiment thresholds upfront so ego never drags out a weak idea."}
+    ],
+    "key_idea": "The only way to win is to learn faster than anyone else.",
+    "daily_action": "Convert one big assumption on your roadmap into a 48-hour smoke test before writing extra code or buying stock.",
+    "decision_context": "Best when launching a new offer, side project, or feature."
+  },
+  {
+    "id": "bk-012",
+    "title": "Deep Work",
+    "author": "Cal Newport",
+    "year": 2016,
+    "category": "Focus & Output",
+    "reading_time": "6 hr",
+    "accent": "#1D3557",
+    "thesis": "Rare, uninterrupted cognitive focus is becoming both increasingly scarce and extraordinarily valuable in a distraction-saturated economy.",
+    "pillars": [
+      {"title": "Batch Shallow Work", "detail": "Contain emails, messages, and admin into narrow scheduled windows so they stop fracturing prime hours."},
+      {"title": "Ritualize Deep Blocks", "detail": "Define location, duration, and phone rules upfront to drop straight into peak concentration."},
+      {"title": "Quit Attention Switching", "detail": "Every quick glance at notifications leaves attention residue that reduces output quality for 15–20 minutes."}
+    ],
+    "key_idea": "High-Quality Work Produced = Time Spent × Intensity of Focus.",
+    "daily_action": "Block one 90-minute phone-free morning window tomorrow for your single highest-leverage deliverable.",
+    "decision_context": "Best when feeling busy all day with little meaningful progress."
+  },
+  {
+    "id": "bk-013",
+    "title": "The Almanack of Naval Ravikant",
+    "author": "Eric Jorgenson",
+    "year": 2020,
+    "category": "Leverage & Wealth",
+    "reading_time": "4 hr",
+    "accent": "#3D5A45",
+    "thesis": "Modern wealth comes from pairing specific knowledge with permissionless leverage—code, media, and capital—not simply renting out more hours.",
+    "pillars": [
+      {"title": "Seek Assets Over Wages", "detail": "You will not build financial freedom renting time linearly; own equity, IP, or cash-flowing systems."},
+      {"title": "Permissionless Leverage", "detail": "Software and media replicate your judgment infinitely at near-zero marginal cost while you sleep."},
+      {"title": "Long-Term Games", "detail": "Play compounding games with long-term people—reputation, trust, and knowledge all pay exponential returns."}
+    ],
+    "key_idea": "Arm yourself with specific knowledge, accountability, and leverage.",
+    "daily_action": "Identify one task you repeat weekly that can be turned into a reusable template, script, or piece of evergreen media.",
+    "decision_context": "Best when deciding where to invest your next 12 months of energy."
+  },
+  {
+    "id": "bk-014",
+    "title": "Predictably Irrational",
+    "author": "Dan Ariely",
+    "year": 2008,
+    "category": "Behavioral Economics",
+    "reading_time": "6 hr",
+    "accent": "#7F4F24",
+    "thesis": "Buyers do not calculate absolute value in a vacuum; they compare options relatively, overvalue 'free', and let expectations reshape experience.",
+    "pillars": [
+      {"title": "Relativity & Decoys", "detail": "Adding a slightly worse middle tier shifts buyers decisively toward your target higher-margin package."},
+      {"title": "Power of Zero Price", "detail": "'Free' triggers an emotional surge beyond a mere $1 discount, transforming conversion economics."},
+      {"title": "Social vs. Market Norms", "detail": "Mixing tiny cash payments into goodwill requests can accidentally kill motivation—pick one norm cleanly."}
+    ],
+    "key_idea": "We are not purely rational decision-makers—we are systematically predictable ones.",
+    "daily_action": "Audit your pricing tiers to ensure there is one unmistakably strong comparison anchor pointing to your best plan.",
+    "decision_context": "Best when structuring pricing pages, bundles, or bonuses."
+  },
+  {
+    "id": "bk-015",
+    "title": "Blue Ocean Strategy",
+    "author": "W. Chan Kim & Renée Mauborgne",
+    "year": 2005,
+    "category": "Competitive Strategy",
+    "reading_time": "6 hr",
+    "accent": "#1E6091",
+    "thesis": "Instead of fighting bloody price wars in existing 'red oceans', use Value Innovation to simultaneously lower costs and create new demand.",
+    "pillars": [
+      {"title": "ERRC Grid", "detail": "Explicitly decide what industry features to Eliminate, Reduce, Raise, and Create to break away from rivals."},
+      {"title": "Look to Non-Customers", "detail": "The biggest growth pools live among people who refuse current options because they are too complex or pricey."},
+      {"title": "Strategic Price Corridor", "detail": "Start from the mass-buyer price point, then engineer the cost structure backwards for healthy margins."}
+    ],
+    "key_idea": "Make the competition irrelevant by changing the rules of value.",
+    "daily_action": "Draft a 4-box ERRC list for your offer to spot one expensive legacy feature buyers rarely appreciate.",
+    "decision_context": "Best when margins are tightening from direct copycats."
+  },
+  {
+    "id": "bk-016",
+    "title": "Good to Great",
+    "author": "Jim Collins",
+    "year": 2001,
+    "category": "Leadership & Operations",
+    "reading_time": "7 hr",
+    "accent": "#7A2828",
+    "thesis": "Enduring breakout companies share disciplined people, disciplined thought, and disciplined action—compounded quietly via a relentless flywheel.",
+    "pillars": [
+      {"title": "First Who, Then What", "detail": "Put exceptional people in key seats before locking in grand strategies so execution adapts naturally."},
+      {"title": "The Hedgehog Concept", "detail": "Focus ruthlessly at the intersection of passion, being best-in-world, and your single economic profit driver."},
+      {"title": "The Flywheel Effect", "detail": "Breakthroughs rarely happen in one dramatic jump; repeated aligned pushes create unstoppable momentum."}
+    ],
+    "key_idea": "Good is the enemy of great—focused discipline turns ordinary effort into compounding dominance.",
+    "daily_action": "Define your single 'profit per X' denominator that actually determines unit economics in your business.",
+    "decision_context": "Best when scaling beyond founder-led hustle."
+  },
+  {
+    "id": "bk-017",
+    "title": "Hooked",
+    "author": "Nir Eyal",
+    "year": 2014,
+    "category": "Retention & Product",
+    "reading_time": "5 hr",
+    "accent": "#4A4E69",
+    "thesis": "Habit-forming products pull users back naturally through a four-stage loop: Trigger → Action → Variable Reward → Investment.",
+    "pillars": [
+      {"title": "Internal Triggers", "detail": "Tie your product to a recurring feeling—boredom, curiosity, uncertainty—so users open it without ads."},
+      {"title": "Variable Rewards", "detail": "Unpredictable delight (insights, progress, social feedback) fuels sustained engagement far better than static screens."},
+      {"title": "Stored Value Investment", "detail": "Every saved note, history entry, or custom preference raises switching costs and deepens loyalty."}
+    ],
+    "key_idea": "Retained users compound; leaky marketing buckets drain budgets forever.",
+    "daily_action": "Add one small 'stored value' step during onboarding so day-two feels better than day-one.",
+    "decision_context": "Best when improving repeat usage, newsletters, or SaaS retention."
+  },
+  {
+    "id": "bk-018",
+    "title": "The Mom Test",
+    "author": "Rob Fitzpatrick",
+    "year": 2013,
+    "category": "Customer Discovery",
+    "reading_time": "3 hr",
+    "accent": "#386641",
+    "thesis": "People politely lie when you ask if they like your idea. Ask about past behavior, actual spending, and current workarounds instead.",
+    "pillars": [
+      {"title": "Never Pitch Your Idea", "detail": "Keep the conversation focused entirely on the customer's life and painful workflows."},
+      {"title": "Anchor to the Past", "detail": "'When did this last happen and what did it cost you?' reveals truth; 'Would you buy?' yields fantasy."},
+      {"title": "Ask for Commitment", "detail": "Genuine interest trades time, reputation, or a deposit—compliments are polite zero-signal noise."}
+    ],
+    "key_idea": "Talk about their life instead of your idea, and facts replace flattery.",
+    "daily_action": "Replace one opinion question in your next customer call with: 'Walk me through the last time you tried to solve that.'",
+    "decision_context": "Best before investing serious capital into a new product or offer."
+  },
+  {
+    "id": "bk-019",
+    "title": "Antifragile",
+    "author": "Nassim Nicholas Taleb",
+    "year": 2012,
+    "category": "Risk & Allocation",
+    "reading_time": "10 hr",
+    "accent": "#2B2D42",
+    "thesis": "Beyond fragile (breaks in chaos) and robust (survives chaos) lies antifragile—systems designed to actually gain strength from volatility and surprise.",
+    "pillars": [
+      {"title": "Barbell Strategy", "detail": "Keep 85–90% in hyper-safe capital and deploy 10–15% into capped-downside, uncapped-upside bets."},
+      {"title": "Via Negativa", "detail": "Improve performance faster by subtracting fragile exposures (debt, concentration, toxic clients) than adding complexity."},
+      {"title": "Optionality Over Prediction", "detail": "You do not need accurate forecasts when your downside is bounded and upside stays open."}
+    ],
+    "key_idea": "Avoid ruin first; time and optionality handle the rest.",
+    "daily_action": "Identify one single point of failure in your income or operations and build one simple backup option.",
+    "decision_context": "Best for portfolio construction, cash reserves, and career hedging."
+  },
+  {
+    "id": "bk-020",
+    "title": "Obviously Awesome",
+    "author": "April Dunford",
+    "year": 2019,
+    "category": "B2B Positioning",
+    "reading_time": "4 hr",
+    "accent": "#2A6F97",
+    "thesis": "Strong positioning frames your product inside a market context where its unique strengths become immediately obvious to the buyers who care most.",
+    "pillars": [
+      {"title": "Start With True Alternatives", "detail": "Your real competitor is often a spreadsheet, manual habit, or doing nothing—not just rival software."},
+      {"title": "Features → Value Proof", "detail": "Translate every distinctive capability into a tangible business outcome the buyer can measure."},
+      {"title": "Best-Fit Buyer First", "detail": "Listen closely to customers who bought fastest and love you most; build positioning around them."}
+    ],
+    "key_idea": "Changing the frame changes how smart customers value the exact same product.",
+    "daily_action": "List the top 3 alternatives prospects actually use before meeting you—including 'do nothing'.",
+    "decision_context": "Best when sales cycles drag because prospects 'don't quite get it'."
+  },
+  {
+    "id": "bk-021",
+    "title": "The Millionaire Next Door",
+    "author": "Thomas Stanley & William Danko",
+    "year": 1996,
+    "category": "Personal Wealth",
+    "reading_time": "6 hr",
+    "accent": "#2D6A4F",
+    "thesis": "Most self-made wealth is quietly accumulated by high-saving business owners and professionals who prioritize independence over luxury consumption.",
+    "pillars": [
+      {"title": "Income ≠ Wealth", "detail": "High earners who spend everything remain fragile; modest earners who invest consistently build net worth."},
+      {"title": "Budget Allocation Edge", "detail": "Wealth builders dedicate more hours to planning investments and taxes than shopping for depreciating toys."},
+      {"title": "Avoid Economic Outpatient Care", "detail": "Self-reliance sharpens judgment and cash-flow discipline across both households and ventures."}
+    ],
+    "key_idea": "Frugality is the quiet engine that creates surplus investment capital.",
+    "daily_action": "Compute your current savings rate (invested surplus ÷ net income) and raise it by just 2% via automation.",
+    "decision_context": "Best when resetting personal finances after a raise or business windfall."
+  },
+  {
+    "id": "bk-022",
+    "title": "Alchemy",
+    "author": "Rory Sutherland",
+    "year": 2019,
+    "category": "Creative Marketing",
+    "reading_time": "6 hr",
+    "accent": "#9B5DE5",
+    "thesis": "Pure logic produces identical, forgettable solutions. Breakthrough marketing leverages psycho-logic—reframing perception to unlock massive value cheaply.",
+    "pillars": [
+      {"title": "Opposite of a Good Idea", "detail": "In marketing, the opposite of a good idea can also be a good idea—test counterintuitive creative angles."},
+      {"title": "Signaling Cost Matters", "detail": "Details that look wasteful (heavy packaging, personal notes) signal confidence, care, and trustworthiness."},
+      {"title": "Reframe the Wait", "detail": "Improving perceived certainty (live progress trackers) often beats expensive engineering to shave 2 minutes."}
+    ],
+    "key_idea": "Solving a problem psychologically is often 10× cheaper than solving it physically.",
+    "daily_action": "Ask how you could double the perceived value of your deliverable without raising its delivery cost.",
+    "decision_context": "Best when out-budgeted by larger competitors."
+  },
+  {
+    "id": "bk-023",
+    "title": "Building a StoryBrand",
+    "author": "Donald Miller",
+    "year": 2017,
+    "category": "Brand Messaging",
+    "reading_time": "4 hr",
+    "accent": "#BC4749",
+    "thesis": "Your customer is the hero of the story, not your brand. Position yourself as the calm, capable guide offering a clear 3-step plan.",
+    "pillars": [
+      {"title": "Guide With Empathy & Authority", "detail": "Show you understand their frustration, then briefly demonstrate competence—never hijack the spotlight."},
+      {"title": "Three-Step Clarity Plan", "detail": "Simple stepping stones eliminate subconscious fear of complexity right before the purchase button."},
+      {"title": "Show Both Stakes", "detail": "Clarify the cost of inaction alongside the positive transformation your buyer gains."}
+    ],
+    "key_idea": "If you confuse, you lose.",
+    "daily_action": "Condense your buying process into 3 short steps (e.g., 1. Pick, 2. Launch, 3. Track) on your main page.",
+    "decision_context": "Best when refreshing a website homepage or sales brochure."
+  },
+  {
+    "id": "bk-024",
+    "title": "High Output Management",
+    "author": "Andrew Grove",
+    "year": 1983,
+    "category": "Operations & Leverage",
+    "reading_time": "7 hr",
+    "accent": "#3A506B",
+    "thesis": "A manager's output equals the output of the organization under their influence—maximized through leverage, leading indicators, and structured 1:1s.",
+    "pillars": [
+      {"title": "Managerial Leverage", "detail": "Small coaching or process improvements multiplied across ten people beat solo heroics every time."},
+      {"title": "Pair Indicators", "detail": "Always balance quantity metrics with quality metrics (e.g., leads generated alongside conversion rate)."},
+      {"title": "Task-Relevant Maturity", "detail": "Adapt oversight style to each person's mastery of the specific task—not their overall seniority."}
+    ],
+    "key_idea": "Everything is a process with a limiting step; protect and accelerate the bottleneck.",
+    "daily_action": "Map one recurring workflow and highlight the single slowest step that governs total weekly output.",
+    "decision_context": "Best when building teams, delegating, or tightening execution."
+  },
+  {
+    "id": "bk-025",
+    "title": "Essentialism",
+    "author": "Greg McKeown",
+    "year": 2014,
+    "category": "Focus & Strategy",
+    "reading_time": "5 hr",
+    "accent": "#5C6B73",
+    "thesis": "The disciplined pursuit of less creates far greater impact than saying yes to every good opportunity that crowds your calendar.",
+    "pillars": [
+      {"title": "Extreme Selection Criteria", "detail": "If an opportunity is not a clear 9/10 'hell yes', treat it as a polite no."},
+      {"title": "Build Buffers", "detail": "Add 50% margin to time estimates so inevitable friction never breaks your core commitments."},
+      {"title": "Eliminate Before Optimizing", "detail": "Never polish a process that should be dropped completely."}
+    ],
+    "key_idea": "Only once you give yourself permission to stop doing everything can you make your highest contribution.",
+    "daily_action": "Decline, cancel, or delegate one low-return commitment sitting on next week's calendar.",
+    "decision_context": "Best when scattered across too many projects at once."
+  },
+  {
+    "id": "bk-026",
+    "title": "Traction",
+    "author": "Gabriel Weinberg & Justin Mares",
+    "year": 2015,
+    "category": "Distribution & Growth",
+    "reading_time": "5 hr",
+    "accent": "#1E6F5C",
+    "thesis": "Almost every product fails due to distribution, not engineering. Test traction channels systematically with the Bullseye Framework.",
+    "pillars": [
+      {"title": "50/50 Rule", "detail": "Split time equally between product building and customer acquisition from the earliest stages."},
+      {"title": "Three-Ring Bullseye", "detail": "Brainstorm all 19 channels, run cheap experiments on 3, then double down relentlessly on the single winner."},
+      {"title": "Find the Uncrowded Channel", "detail": "Go where your buyers already gather while competitors blindly overbid on saturated ad feeds."}
+    ],
+    "key_idea": "One working distribution channel can carry an entire business.",
+    "daily_action": "Design one $50 or 3-hour experiment on a marketing channel you have not tested in the last 90 days.",
+    "decision_context": "Best when growth plateaus on your primary lead source."
+  },
+  {
+    "id": "bk-027",
+    "title": "Poor Charlie's Almanack",
+    "author": "Charles T. Munger",
+    "year": 2005,
+    "category": "Mental Models",
+    "reading_time": "9 hr",
+    "accent": "#3C2F2F",
+    "thesis": "Superior judgment comes from building a latticework of durable mental models across economics, psychology, math, and biology—plus inverting tough problems.",
+    "pillars": [
+      {"title": "Inversion", "detail": "Instead of asking only how to succeed, list every guaranteed way to fail—and systematically avoid them."},
+      {"title": "Incentive Superpower", "detail": "Show me the incentive and I will show you the outcome; align compensation carefully before blaming behavior."},
+      {"title": "Lollapalooza Effects", "detail": "Multiple subtle forces pulling the same direction create non-linear, explosive outcomes."}
+    ],
+    "key_idea": "It is remarkable how much long-term advantage people have gotten by trying to be consistently not stupid.",
+    "daily_action": "Write 5 ways your current top goal could completely fail, then block the #1 failure mode today.",
+    "decision_context": "Best for complex capital allocation or long-horizon strategy."
+  },
+  {
+    "id": "bk-028",
+    "title": "The Personal MBA",
+    "author": "Josh Kaufman",
+    "year": 2010,
+    "category": "Business Fundamentals",
+    "reading_time": "8 hr",
+    "accent": "#2F4858",
+    "thesis": "Every sustainable enterprise reduces to five interdependent parts: Value Creation, Marketing, Sales, Value Delivery, and Finance.",
+    "pillars": [
+      {"title": "Iron Law of the Market", "detail": "No amount of polish rescues a weak market—start with urgent, proven human demand."},
+      {"title": "Four Methods to Grow Revenue", "detail": "Increase customers, average transaction size, repeat frequency, or raise prices strategically."},
+      {"title": "Profit Margin & Cash Flow", "detail": "Cash is the oxygen of business; always monitor net surplus and payback timing."}
+    ],
+    "key_idea": "Businesses exist to deliver value people happily pay for—profitably and repeatedly.",
+    "daily_action": "Pick one of the four revenue levers (customers, ticket size, frequency, price) and sketch a quick 10% lift.",
+    "decision_context": "Best for auditing a business model end-to-end in 30 minutes."
+  },
+  {
+    "id": "bk-029",
+    "title": "Range",
+    "author": "David Epstein",
+    "year": 2019,
+    "category": "Learning & Innovation",
+    "reading_time": "6 hr",
+    "accent": "#486B5A",
+    "thesis": "In wicked, unpredictable environments—like business, markets, and creative strategy—generalists who blend diverse domains consistently out-innovate narrow specialists.",
+    "pillars": [
+      {"title": "Sampling Period", "detail": "Early breadth improves 'match quality'—helping you discover high-leverage intersections others miss."},
+      {"title": "Analogical Thinking", "detail": "Borrowing proven structures from unrelated industries unlocks breakthrough marketing and products."},
+      {"title": "Desirable Difficulty", "detail": "Struggling slightly while learning creates durable mastery far better than effortless skimming."}
+    ],
+    "key_idea": "How wicked is the world? The less repetitive the rules, the more range pays off.",
+    "daily_action": "Take one concept from today's book and write down how it applies to a totally different industry you admire.",
+    "decision_context": "Best when feeling stuck inside an industry echo chamber."
+  },
+  {
+    "id": "bk-030",
+    "title": "Principles",
+    "author": "Ray Dalio",
+    "year": 2017,
+    "category": "Systems & Decisions",
+    "reading_time": "9 hr",
+    "accent": "#2C3539",
+    "thesis": "Life and investing work like machines: treat painful mistakes as diagnostic data, write down explicit principles, and improve the machine continuously.",
+    "pillars": [
+      {"title": "Pain + Reflection = Progress", "detail": "Every setback hides a repeatable lesson if ego steps aside long enough to document it."},
+      {"title": "Believability-Weighted Input", "detail": "Not all opinions weigh equally; privilege feedback from people with proven track records in that exact domain."},
+      {"title": "Five-Step Loop", "detail": "Goals → Problems → Diagnosis → Design → Doing creates relentless operational evolution."}
+    ],
+    "key_idea": "Turn every recurring decision into a written principle you can refine instead of re-deciding from emotion.",
+    "daily_action": "Log one recent mistake alongside a 1-sentence operating rule that prevents it from recurring.",
+    "decision_context": "Best during quarterly reviews or post-mortems."
+  },
+  {
+    "id": "bk-031",
+    "title": "Cashvertising",
+    "author": "Drew Eric Whitman",
+    "year": 2008,
+    "category": "Direct Response Copy",
+    "reading_time": "4 hr",
+    "accent": "#A63D2F",
+    "thesis": "Direct-response copy wins attention by tying products directly to primal human drives—survival, comfort, status, security, and freedom from pain.",
+    "pillars": [
+      {"title": "Headline Does 80% of Work", "detail": "If the headline fails to stop the reader and promise a clear benefit, body copy is rarely read."},
+      {"title": "Specificity Breeds Belief", "detail": "'Saves 4.3 hours weekly' outperforms vague slogans like 'boosts productivity dramatically.'"},
+      {"title": "Create Vivid Mental Movies", "detail": "Help readers visualize the exact before-and-after scene of owning your solution."}
+    ],
+    "key_idea": "People buy outcomes that satisfy deep biological desires, then check specs to feel smart.",
+    "daily_action": "Replace two vague adjectives on your offer page with exact numbers, timeframes, or sensory outcomes.",
+    "decision_context": "Best when writing ads, emails, or product listings that must convert quickly."
+  },
+  {
+    "id": "bk-032",
+    "title": "Crossing the Chasm",
+    "author": "Geoffrey Moore",
+    "year": 1991,
+    "category": "Go-To-Market",
+    "reading_time": "6 hr",
+    "accent": "#28536B",
+    "thesis": "Visionary early adopters buy eagerly—but pragmatic mainstream buyers wait for complete solutions, peer references, and rock-solid proof.",
+    "pillars": [
+      {"title": "Beachhead Strategy", "detail": "Win one tight, referenceable customer segment 100% before expanding to adjacent verticals."},
+      {"title": "Whole Product", "detail": "Mainstream buyers expect onboarding, templates, support, and integrations—not just raw features."},
+      {"title": "Bowling Pin Expansion", "detail": "Use credibility from the first knocked-down niche to topple the next closely connected niche."}
+    ],
+    "key_idea": "Mainstream buyers do not want the newest tech—they want the safest proven upgrade.",
+    "daily_action": "Identify the single missing 'whole product' element (setup guide, guarantee, or case study) hesitant buyers ask about.",
+    "decision_context": "Best when early-adopter hype slows and mainstream sales stall."
+  },
+  {
+    "id": "bk-033",
+    "title": "The 1-Page Marketing Plan",
+    "author": "Allan Dib",
+    "year": 2016,
+    "category": "Marketing Systems",
+    "reading_time": "4 hr",
+    "accent": "#2A6041",
+    "thesis": "Effective small-business marketing fits on one clean 3×3 grid covering Before (Prospect), During (Lead), and After (Customer) stages.",
+    "pillars": [
+      {"title": "Target Narrowly", "detail": "A sharply selected niche lets a modest budget dominate attention and message relevance."},
+      {"title": "Capture Leads First", "detail": "Most visitors are not ready to buy today; earn permission to follow up with a high-value lead magnet."},
+      {"title": "After-Phase Profits", "detail": "Repeat sales, upsells, and systematic referrals generate the highest-margin revenue in any business."}
+    ],
+    "key_idea": "Marketing's job is not to force an instant marriage—it is to earn the next date reliably.",
+    "daily_action": "Check which of the 9 stages (target, message, media, lead capture, nurture, conversion, delivery, LTV, referral) is currently weakest.",
+    "decision_context": "Best for turning ad-hoc promotions into a predictable revenue machine."
+  },
+  {
+    "id": "bk-034",
+    "title": "Die With Zero",
+    "author": "Bill Perkins",
+    "year": 2020,
+    "category": "Capital & Purpose",
+    "reading_time": "5 hr",
+    "accent": "#B07D2B",
+    "thesis": "Money is stored life energy. Optimize for lifetime fulfillment and timely experiences across health buckets rather than hoarding endlessly out of habit.",
+    "pillars": [
+      {"title": "Memory Dividends", "detail": "Great experiences pay emotional dividends every time you remember and share them across future decades."},
+      {"title": "Time-Bucket Planning", "detail": "Health, money, and free time rarely peak together—map investments and milestones to the right decade."},
+      {"title": "Give While Alive", "detail": "Supporting family or meaningful causes earlier multiplies impact when recipients need it most."}
+    ],
+    "key_idea": "The point of capital compounding is buying freedom and meaningful life experiences—not winning the highest grave score.",
+    "daily_action": "Add one intentional 'memory dividend' goal alongside your financial targets for the next 12 months.",
+    "decision_context": "Best when balancing aggressive saving with living intentionally."
+  },
+  {
+    "id": "bk-035",
+    "title": "The Simple Path to Wealth",
+    "author": "JL Collins",
+    "year": 2016,
+    "category": "Investing Fundamentals",
+    "reading_time": "5 hr",
+    "accent": "#1B5E43",
+    "thesis": "Spend less than you earn, avoid destructive high-interest debt, invest surplus steadily into low-cost broad index funds, and let decades work quietly.",
+    "pillars": [
+      {"title": "Simplicity Beats Fees", "detail": "A 1% annual advisory fee compounded over 30 years quietly consumes nearly a quarter of your final nest egg."},
+      {"title": "Volatility Is the Fee", "detail": "Market drops are normal admissions tickets for long-term equity returns—not signs to panic-sell."},
+      {"title": "Freedom Fund First", "detail": "Liquid invested reserves grant bargaining power over every career and business decision you face."}
+    ],
+    "key_idea": "Complex products enrich sellers; simple low-cost ownership enriches holders.",
+    "daily_action": "Check the expense ratio or fee on your largest savings/investment vehicle and compare it with a low-cost index benchmark.",
+    "decision_context": "Best when building an effortless, low-stress core portfolio."
+  },
+  {
+    "id": "bk-036",
+    "title": "The 48 Laws of Power (Critical Lens)",
+    "author": "Robert Greene",
+    "year": 1998,
+    "category": "Strategy & Dynamics",
+    "reading_time": "12 hr",
+    "accent": "#4E1D24",
+    "thesis": "Power dynamics operate inside every organization and negotiation. Studying them keeps you observant, calm, and strategically resilient—without becoming cynical.",
+    "pillars": [
+      {"title": "Win Through Actions", "detail": "Demonstrated results settle debates cleanly without creating bruised egos that linger for months."},
+      {"title": "Master Emotional Control", "detail": "Silence and composure preserve leverage whenever counterparts try to provoke hasty reactions."},
+      {"title": "Guard Reputation Fiercely", "detail": "Trust takes years to earn and moments to fracture; let credibility do the heavy selling before you enter the room."}
+    ],
+    "key_idea": "Observe incentives and unspoken dynamics calmly so you respond with strategy instead of impulse.",
+    "daily_action": "In one meeting today, speak 30% less than usual and let your final recommendation land with calm brevity.",
+    "decision_context": "Best when navigating high-stakes partnerships, politics, or boardrooms."
+  }
+]

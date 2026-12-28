@@ -1,0 +1,86 @@
+{
+  "edition_number": 4,
+  "date": "2026-12-25",
+  "language": "English",
+  "language_code": "en",
+  "timezone": "Asia/Kathmandu",
+  "schedule": "8:00 AM NPT Daily (02:15 UTC)",
+  "generated_at_npt": "2026-12-28 20:03 NPT",
+  "cycles": {
+    "books": 1,
+    "marketing": 1,
+    "capital": 1
+  },
+  "catalog_sizes": {
+    "books": 36,
+    "marketing": 36,
+    "capital": 36
+  },
+  "used_counts": {
+    "books": 4,
+    "marketing": 4,
+    "capital": 4
+  },
+  "book": {
+    "id": "bk-004",
+    "title": "Positioning: The Battle for Your Mind",
+    "author": "Al Ries & Jack Trout",
+    "year": 1981,
+    "category": "Brand Strategy",
+    "reading_time": "5 hr",
+    "accent": "#8C5A2B",
+    "thesis": "Marketing battles are not fought over products in stores, but over owning a distinct, simple slot inside the prospect's mind.",
+    "pillars": [
+      {
+        "title": "Be First or Create a Category",
+        "detail": "It is far easier to lead a narrow new category than to outspend the leader in a crowded one."
+      },
+      {
+        "title": "Own One Word",
+        "detail": "Sharp brands sacrifice broad appeal to own a single unmistakable attribute customers recall instantly."
+      },
+      {
+        "title": "Reposition the Competitor",
+        "detail": "Frame what rivals stand for in a way that turns their default strength into a drawback for your target niche."
+      }
+    ],
+    "key_idea": "The best message is an oversimplified truth anchored to what the buyer already knows.",
+    "daily_action": "Rewrite your headline in under 10 words naming exactly who it is for and why it is the only obvious pick.",
+    "decision_context": "Best when your product feels overlooked in a noisy market."
+  },
+  "marketing": {
+    "id": "mk-004",
+    "name": "Specific Social Proof",
+    "category": "Trust & Credibility",
+    "trigger": "Similarity Consensus",
+    "difficulty": "Low",
+    "impact_score": 8.9,
+    "accent": "#1B5E43",
+    "mechanism": "Generic praise ('Great service!') registers as ad noise. Concrete, relatable outcomes from buyers matching the prospect's exact profile lower perceived risk immediately.",
+    "real_world_example": "SaaS onboarding pages showing 'Trusted by 412 boutique dental clinics across 6 countries' outperform 'Trusted by thousands of happy businesses.'",
+    "swipe_before": "Loved by customers worldwide!",
+    "swipe_after": "Used by 148 independent retailers to cut stockouts by 31% in 60 days.",
+    "playbook_steps": [
+      "Collect before-and-after metrics from 3–5 happy clients in your exact target niche.",
+      "Place the single most relatable testimonial directly adjacent to the checkout or booking button.",
+      "Include role, business type, and one specific number whenever permitted."
+    ],
+    "ethics_guardrail": "Every number and quote must be real, verifiable, and approved by the customer.",
+    "metric_to_track": "Checkout Conversion Rate"
+  },
+  "capital": {
+    "id": "cp-004",
+    "name": "Expense Elimination as Guaranteed Return",
+    "category": "Capital Efficiency",
+    "risk_tier": "Conservative",
+    "risk_score": 1,
+    "liquidity": "Immediate",
+    "time_horizon": "Ongoing",
+    "annual_rate_pct": 10.0,
+    "accent": "#386641",
+    "core_mechanism": "Cutting $100/month of wasted recurring fees or high-interest debt frees $1,200/year after tax—equivalent to earning a guaranteed pre-tax return on $20,000+ of invested capital.",
+    "why_money_grows": "Every eliminated high-interest loan (18–24% APR) immediately delivers a risk-free return that almost no liquid market reliably beats.",
+    "risk_controls": "Cut genuine waste and idle subscriptions—not health, core skills, or high-ROI tools that raise earning power.",
+    "first_step": "Review the last 60 days of statements and redirect two unused subscriptions straight into savings/debt paydown."
+  }
+}

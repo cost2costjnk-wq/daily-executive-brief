@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Daily Ledger — Daily Book, Marketing & Capital Briefs</title>
+  <meta name="description" content="Automated daily 8:00 AM NPT executive reports: non-repeating book pickups, marketing tactics, money-from-money strategies, visual cards, PDF exports, and weekly recaps." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,600;6..72,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <header class="masthead">
+      <div>
+        <h1>The Daily Ledger</h1>
+        <div class="mast-sub">One Book. One Marketing Edge. One Capital Strategy.</div>
+      </div>
+      <div class="mast-meta mono">
+        <div>Single Language: English</div>
+        <div class="schedule-pill">● 8:00 AM NPT Daily (02:15 UTC)</div>
+      </div>
+    </header>
+
+    <section class="hero">
+          <a href="reports/daily/2026-12-28/index.html">
+            <img src="reports/daily/2026-12-28/hero-card.png" alt="Latest edition cover poster" />
+          </a>
+          <div>
+            <div class="hero-kicker mono">Latest Edition · #007 · 2026-12-28</div>
+            <h2>Made to Stick</h2>
+            <p><strong>Marketing Edge:</strong> Micro-Commitment Ladder (8.7/10)<br/>
+               <strong>Money From Money:</strong> Bulk Inventory Turnover Arbitrage (Moderate risk, 14.0% illustrative)</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="reports/daily/2026-12-28/index.html">Open Today's Report</a>
+              <a class="btn btn-secondary" href="reports/daily/2026-12-28/report.pdf" download>Download PDF</a>
+              <a class="btn btn-secondary" href="reports/daily/2026-12-28/book-card.png" download>Book Card PNG</a>
+            </div>
+          </div>
+        </section>
+
+    <section class="kpi-strip">
+      <div class="kpi">
+        <div class="label">Daily Editions</div>
+        <div class="value mono">7</div>
+      </div>
+      <div class="kpi">
+        <div class="label">Weekly Recaps</div>
+        <div class="value mono">1</div>
+      </div>
+      <div class="kpi">
+        <div class="label">Cycle 1 Coverage</div>
+        <div class="value mono">7/36</div>
+        <div class="bar-track"><div class="bar-fill" style="width:19%;"></div></div>
+      </div>
+      <div class="kpi">
+        <div class="label">Duplicate Topics</div>
+        <div class="value mono" style="color:var(--emerald);">0</div>
+      </div>
+    </section>
+
+    <div class="tabs" role="tablist">
+      <button class="tab active" data-tab="daily">Daily Editions</button>
+      <button class="tab" data-tab="weekly">Weekly Recaps</button>
+      <button class="tab" data-tab="ledger">Zero-Repeat Ledger</button>
+      <button class="tab" data-tab="upload">Upload Book Image</button>
+    </div>
+
+    <div id="view-daily" class="tab-view">
+      <div class="toolbar">
+        <input id="search-input" type="search" placeholder="Search books, tactics, strategies, or dates…" />
+        <select id="risk-filter">
+          <option value="">All Capital Risk Tiers</option>
+          <option value="Conservative">Conservative</option>
+          <option value="Moderate">Moderate</option>
+          <option value="Growth">Growth</option>
+        </select>
+      </div>
+      <div id="daily-grid" class="grid"></div>
+    </div>
+
+    <div id="view-weekly" class="tab-view hidden">
+      <div id="weekly-grid" class="grid"></div>
+    </div>
+
+    <div id="view-ledger" class="tab-view hidden">
+      <div class="panel">
+        <h2 style="margin-top:0;">Deduplication History Ledger</h2>
+        <p style="font-size:14px;color:var(--muted);margin-top:-6px;">Every book, marketing tactic, and capital strategy below is locked inside <code>state/history.json</code> so the engine never repeats an entry within a cycle.</p>
+        <div style="overflow-x:auto;">
+          <table class="ledger-table">
+            <thead><tr><th>Date</th><th>Book Pick</th><th>Marketing Edge</th><th>Capital Strategy</th></tr></thead>
+            <tbody id="ledger-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div id="view-upload" class="tab-view hidden">
+      <div class="panel">
+        <h2 style="margin-top:0;">Feature Your Own Book or Page Image</h2>
+        <p style="font-size:14.5px;">Drop any <code>.jpg</code>, <code>.png</code>, or <code>.webp</code> photo of a book cover or page into <code>uploads/incoming/</code> and commit it to GitHub — the very next <strong>8:00 AM NPT</strong> automated run picks it up, embeds your photo directly into the visual report cards and PDF, records its SHA-256 hash so it never repeats, and archives it into <code>uploads/processed/</code>.</p>
+        <pre class="code-box"><code># Or generate an edition right away with your own image:
+python3 -m src.generate_report --mode daily --image path/to/book_cover.jpg --book-title "Your Book Title"
+
+# Optional AI vision extraction (in GitHub Actions Secrets):
+# Add GEMINI_API_KEY for automatic cover-text & framework extraction from photos.</code></pre>
+      </div>
+    </div>
+
+    <footer class="mono">
+      <span>The Daily Ledger · cost2costjnk-wq/daily-executive-brief</span>
+      <span>Last rebuilt 2026-12-28 20:05 NPT</span>
+    </footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

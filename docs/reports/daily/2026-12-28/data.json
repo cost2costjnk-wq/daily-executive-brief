@@ -1,0 +1,86 @@
+{
+  "edition_number": 7,
+  "date": "2026-12-28",
+  "language": "English",
+  "language_code": "en",
+  "timezone": "Asia/Kathmandu",
+  "schedule": "8:00 AM NPT Daily (02:15 UTC)",
+  "generated_at_npt": "2026-12-28 20:03 NPT",
+  "cycles": {
+    "books": 1,
+    "marketing": 1,
+    "capital": 1
+  },
+  "catalog_sizes": {
+    "books": 36,
+    "marketing": 36,
+    "capital": 36
+  },
+  "used_counts": {
+    "books": 7,
+    "marketing": 7,
+    "capital": 7
+  },
+  "book": {
+    "id": "bk-007",
+    "title": "Made to Stick",
+    "author": "Chip Heath & Dan Heath",
+    "year": 2007,
+    "category": "Communication & Copy",
+    "reading_time": "6 hr",
+    "accent": "#B07D2B",
+    "thesis": "Ideas survive and spread when they follow the SUCCESs checklist: Simple, Unexpected, Concrete, Credible, Emotional, and Story-driven.",
+    "pillars": [
+      {
+        "title": "Curse of Knowledge",
+        "detail": "Experts use abstract jargon because they already know the context; listeners need vivid, sensory language."
+      },
+      {
+        "title": "Break the Pattern",
+        "detail": "Surprise captures attention, then curiosity keeps it open until your insight closes the gap."
+      },
+      {
+        "title": "Make Stats Tangible",
+        "detail": "Scale giant figures down to human-sized comparisons people can picture immediately."
+      }
+    ],
+    "key_idea": "If your message tries to say three things, it usually says none of them.",
+    "daily_action": "Cut your next pitch or post down to one single core takeaway illustrated by one concrete 20-second example.",
+    "decision_context": "Best when writing marketing copy, sales decks, or executive memos."
+  },
+  "marketing": {
+    "id": "mk-007",
+    "name": "Micro-Commitment Ladder",
+    "category": "Funnel Strategy",
+    "trigger": "Consistency Principle",
+    "difficulty": "Medium",
+    "impact_score": 8.7,
+    "accent": "#2E4057",
+    "mechanism": "Asking cold visitors for a large commitment upfront triggers defensive resistance. Small low-friction 'yes' steps align self-identity and warm prospects naturally.",
+    "real_world_example": "Interactive calculators and 30-second diagnostic quizzes routinely convert 3–5× better than 'Book a 45-Minute Sales Call' cold buttons.",
+    "swipe_before": "Sign Up for Annual Consulting ($3,000)",
+    "swipe_after": "Step 1: Score your funnel in 60 seconds (Free) → Step 2: Get your custom 3-fix roadmap.",
+    "playbook_steps": [
+      "Break your primary conversion into a tiny helpful Step 1 under 60 seconds.",
+      "Tailor the next step dynamically using the answer they just gave you.",
+      "Never ask for sensitive details before proving initial usefulness."
+    ],
+    "ethics_guardrail": "Make Step 1 genuinely valuable even if the visitor never buys.",
+    "metric_to_track": "Visitor-to-Lead & Lead-to-Paid Conversion"
+  },
+  "capital": {
+    "id": "cp-007",
+    "name": "Bulk Inventory Turnover Arbitrage",
+    "category": "Operating Capital",
+    "risk_tier": "Moderate",
+    "risk_score": 6,
+    "liquidity": "Low–Medium (30–90 days)",
+    "time_horizon": "Quarterly cycles",
+    "annual_rate_pct": 14.0,
+    "accent": "#A63D2F",
+    "core_mechanism": "Deploy working capital to purchase proven, non-perishable fast-moving inventory in wholesale tiers (15–30% cheaper unit cost) and turn the stock over multiple times per year.",
+    "why_money_grows": "Margin × Turnover drives exponential cash compounding: earning 12% net margin four times a year multiplies deployed capital far faster than static deposits.",
+    "risk_controls": "Track dead-stock age rigidly; test small sell-through velocity before locking capital into big MOQ pallets.",
+    "first_step": "Calculate inventory turnover days for your top 5 best-sellers and negotiate volume breaks strictly on the top 2."
+  }
+}

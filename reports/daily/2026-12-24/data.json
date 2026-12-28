@@ -1,0 +1,86 @@
+{
+  "edition_number": 3,
+  "date": "2026-12-24",
+  "language": "English",
+  "language_code": "en",
+  "timezone": "Asia/Kathmandu",
+  "schedule": "8:00 AM NPT Daily (02:15 UTC)",
+  "generated_at_npt": "2026-12-28 20:02 NPT",
+  "cycles": {
+    "books": 1,
+    "marketing": 1,
+    "capital": 1
+  },
+  "catalog_sizes": {
+    "books": 36,
+    "marketing": 36,
+    "capital": 36
+  },
+  "used_counts": {
+    "books": 3,
+    "marketing": 3,
+    "capital": 3
+  },
+  "book": {
+    "id": "bk-003",
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "year": 2018,
+    "category": "Execution & Systems",
+    "reading_time": "6 hr",
+    "accent": "#234E70",
+    "thesis": "You do not rise to the level of your goals; you fall to the level of your systems. Tiny 1% improvements compound into remarkable results.",
+    "pillars": [
+      {
+        "title": "Design the Environment",
+        "detail": "Make good cues obvious and frictionless; hide distractions so willpower is rarely required."
+      },
+      {
+        "title": "Identity-Based Habits",
+        "detail": "Every small action casts a vote for the type of operator, investor, or builder you want to become."
+      },
+      {
+        "title": "Two-Minute Rule",
+        "detail": "Shrink any intimidating habit until it takes under two minutes to start; consistency precedes intensity."
+      }
+    ],
+    "key_idea": "Goals determine direction, but systems determine progress.",
+    "daily_action": "Remove one friction step from your highest-leverage morning habit tonight so tomorrow starts effortlessly.",
+    "decision_context": "Best when building consistent publishing, investing, or learning routines."
+  },
+  "marketing": {
+    "id": "mk-002",
+    "name": "Price Anchoring First",
+    "category": "Pricing Psychology",
+    "trigger": "Anchoring Heuristic",
+    "difficulty": "Low",
+    "impact_score": 9.0,
+    "accent": "#8C5A2B",
+    "mechanism": "The very first figure a buyer sees sets the subconscious yardstick for every number that follows, making subsequent prices feel modest or expensive purely by contrast.",
+    "real_world_example": "Luxury boutiques display a $4,800 hero jacket near the entrance so a $650 sweater inside feels comparatively reasonable.",
+    "swipe_before": "Our complete branding kit is $1,200.",
+    "swipe_after": "Hiring a senior agency averages $12,000+. Our complete branding kit delivers the same core assets for $1,200.",
+    "playbook_steps": [
+      "Always order pricing tables from highest tier (Enterprise/VIP) to lowest tier left-to-right.",
+      "Quantify the cost of the buyer's real alternative (agency, lost hours, error cost) before revealing your price.",
+      "State the total annual value delivered separately from the monthly payment."
+    ],
+    "ethics_guardrail": "Only cite realistic, verifiable comparison benchmarks—never invent inflated 'was $9,999' strikethrough numbers.",
+    "metric_to_track": "Proposal Close Rate & Discount Request Frequency"
+  },
+  "capital": {
+    "id": "cp-003",
+    "name": "Dividend Reinvestment Flywheel (DRIP)",
+    "category": "Income Investing",
+    "risk_tier": "Moderate",
+    "risk_score": 5,
+    "liquidity": "High",
+    "time_horizon": "5–15+ years",
+    "annual_rate_pct": 7.5,
+    "accent": "#2D6A4F",
+    "core_mechanism": "Own resilient dividend-paying companies or dividend ETFs and plow 100% of every cash payout directly back into additional shares.",
+    "why_money_grows": "Creates a double engine: share count rises every payout cycle, and each new share earns its own future rising dividend.",
+    "risk_controls": "Avoid ultra-high 'yield traps' where payout ratios exceed sustainable free cash flow; inspect 5-year dividend consistency.",
+    "first_step": "Compare dividend payout ratios and 5-year cash-flow coverage before buying any income stock."
+  }
+}
