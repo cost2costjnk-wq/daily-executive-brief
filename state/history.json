@@ -9,7 +9,8 @@
     "bk-004",
     "bk-005",
     "bk-006",
-    "bk-007"
+    "bk-007",
+    "bk-008"
   ],
   "used_marketing": [
     "mk-001",
@@ -18,7 +19,8 @@
     "mk-004",
     "mk-005",
     "mk-006",
-    "mk-007"
+    "mk-007",
+    "mk-008"
   ],
   "used_capital": [
     "cp-001",
@@ -27,7 +29,8 @@
     "cp-004",
     "cp-005",
     "cp-006",
-    "cp-007"
+    "cp-007",
+    "cp-008"
   ],
   "used_image_hashes": [],
   "cycles": {
@@ -153,6 +156,24 @@
       "capital_category": "Operating Capital",
       "capital_risk_tier": "Moderate",
       "capital_rate_pct": 14.0,
+      "has_uploaded_image": false
+    },
+    {
+      "edition_number": 8,
+      "date": "2026-12-29",
+      "agent_mode": "live-signals-curated",
+      "book_id": "bk-008",
+      "book_title": "The Intelligent Investor",
+      "book_category": "Investing & Capital",
+      "marketing_id": "mk-008",
+      "marketing_name": "Charm vs. Prestige Pricing",
+      "marketing_category": "Pricing Psychology",
+      "marketing_impact": 7.9,
+      "capital_id": "cp-008",
+      "capital_name": "High-Utility Tool & Equipment Rental Yield",
+      "capital_category": "Real Assets",
+      "capital_risk_tier": "Moderate",
+      "capital_rate_pct": 15.0,
       "has_uploaded_image": false
     }
   ],

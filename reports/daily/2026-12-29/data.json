@@ -1,0 +1,133 @@
+{
+  "edition_number": 8,
+  "date": "2026-12-29",
+  "language": "English",
+  "language_code": "en",
+  "timezone": "Asia/Kathmandu",
+  "schedule": "8:00 AM NPT Daily (02:15 UTC)",
+  "generated_at_npt": "2026-12-29 15:14 NPT",
+  "agent_mode": "live-signals-curated",
+  "agent_trace": {
+    "agent_mode": "live-signals-curated",
+    "started_at_npt": "2026-12-29 15:14:39 NPT",
+    "completed_at_npt": "2026-12-29 15:14:40 NPT",
+    "live_signals": [
+      {
+        "topic": "Marketing",
+        "title": "Google updates Search profiles with design update, lower subscriber requirements and single login",
+        "url": "https://searchengineland.com/google-updates-search-profiles-with-design-update-lower-subscriber-requirements-and-single-login-488827"
+      },
+      {
+        "topic": "Marketing",
+        "title": "OpenAI is turning ChatGPT ads into conversations",
+        "url": "https://searchengineland.com/openai-is-turning-chatgpt-ads-into-conversations-488949"
+      },
+      {
+        "topic": "Finance News",
+        "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
+        "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "topic": "Finance News",
+        "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+        "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "grounding_sources": [],
+    "attempts": 0,
+    "steps": [
+      {
+        "step": "load_memory",
+        "status": "ok",
+        "detail": "Loaded exclusion memory: 7 books, 7 marketing tactics, 7 capital strategies."
+      },
+      {
+        "step": "fetch_live_signals",
+        "status": "ok",
+        "detail": "Collected 4 live RSS headlines across marketing, business, and investing."
+      },
+      {
+        "step": "llm_research",
+        "status": "skipped",
+        "detail": "GEMINI_API_KEY not configured; falling back to curated zero-repeat catalog enriched with live signals."
+      }
+    ]
+  },
+  "cycles": {
+    "books": 1,
+    "marketing": 1,
+    "capital": 1
+  },
+  "catalog_sizes": {
+    "books": 36,
+    "marketing": 36,
+    "capital": 36
+  },
+  "used_counts": {
+    "books": 8,
+    "marketing": 8,
+    "capital": 8
+  },
+  "book": {
+    "id": "bk-008",
+    "title": "The Intelligent Investor",
+    "author": "Benjamin Graham",
+    "year": 1949,
+    "category": "Investing & Capital",
+    "reading_time": "11 hr",
+    "accent": "#1B4332",
+    "thesis": "Intelligent investing separates calm business analysis from emotional market swings—anchored by an ironclad Margin of Safety.",
+    "pillars": [
+      {
+        "title": "Mr. Market Metaphor",
+        "detail": "Daily prices behave like a manic partner offering quotes; you only have to trade when the price favors you."
+      },
+      {
+        "title": "Margin of Safety",
+        "detail": "Pay meaningfully below conservative intrinsic value so ordinary mistakes do not permanently impair capital."
+      },
+      {
+        "title": "Investor vs. Speculator",
+        "detail": "Investors demand principal safety and satisfactory return; speculators bet purely on someone paying more next."
+      }
+    ],
+    "key_idea": "The investor's chief problem—and worst enemy—is likely to be himself.",
+    "daily_action": "Write a 3-line investment thesis for one holding you own, stating explicitly what would prove you wrong.",
+    "decision_context": "Best during market volatility or when reviewing asset allocations."
+  },
+  "marketing": {
+    "id": "mk-008",
+    "name": "Charm vs. Prestige Pricing",
+    "category": "Pricing Psychology",
+    "trigger": "Subconscious Signal Parsing",
+    "difficulty": "Low",
+    "impact_score": 7.9,
+    "accent": "#B07D2B",
+    "mechanism": "Left-digit endings (.99 / 49) emphasize value and practicality, whereas crisp round numbers ($500 / $2,000) signal confidence, quality, and luxury craft.",
+    "real_world_example": "Mass e-commerce thrives on $29.99 items; executive coaching and luxury watches almost always use clean round prices.",
+    "swipe_before": "Executive Strategy Retreat: $4,997.95",
+    "swipe_after": "Executive Strategy Retreat: $5,000 (all-inclusive)",
+    "playbook_steps": [
+      "Match price formatting to your brand's core promise: discount/value vs. premium/trust.",
+      "Remove unnecessary '.00' decimals on clean round figures to reduce visual friction.",
+      "Test rounded vs. 9-ending prices only with identical copy and audience traffic."
+    ],
+    "ethics_guardrail": "Transparently display taxes and total fees upfront at checkout.",
+    "metric_to_track": "Conversion Rate by Price Format"
+  },
+  "capital": {
+    "id": "cp-008",
+    "name": "High-Utility Tool & Equipment Rental Yield",
+    "category": "Real Assets",
+    "risk_tier": "Moderate",
+    "risk_score": 5,
+    "liquidity": "Low",
+    "time_horizon": "1–5 years",
+    "annual_rate_pct": 15.0,
+    "accent": "#7F4F24",
+    "core_mechanism": "Purchase durable, high-demand professional gear (camera kits, specialty construction tools, event lighting, audio rigs) that renters need occasionally rather than owning.",
+    "why_money_grows": "A $2,000 kit rented 4–6 days monthly at $75–$100/day pays back principal inside a year and produces ongoing cash flow afterward.",
+    "risk_controls": "Require refundable deposits, clear rental contracts, maintenance buffers, and theft/damage insurance.",
+    "first_step": "Research local weekend rental rates on 3 durable items you already know how to inspect and maintain."
+  }
+}
