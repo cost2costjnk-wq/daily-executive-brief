@@ -1,0 +1,133 @@
+{
+  "edition_number": 9,
+  "date": "2026-12-30",
+  "language": "English",
+  "language_code": "en",
+  "timezone": "Asia/Kathmandu",
+  "schedule": "8:00 AM NPT Daily (02:15 UTC)",
+  "generated_at_npt": "2026-12-30 15:02 NPT",
+  "agent_mode": "live-signals-curated",
+  "agent_trace": {
+    "agent_mode": "live-signals-curated",
+    "started_at_npt": "2026-12-30 15:02:31 NPT",
+    "completed_at_npt": "2026-12-30 15:02:32 NPT",
+    "live_signals": [
+      {
+        "topic": "Marketing",
+        "title": "Google updates Search profiles with design update, lower subscriber requirements and single login",
+        "url": "https://searchengineland.com/google-updates-search-profiles-with-design-update-lower-subscriber-requirements-and-single-login-488827"
+      },
+      {
+        "topic": "Marketing",
+        "title": "OpenAI is turning ChatGPT ads into conversations",
+        "url": "https://searchengineland.com/openai-is-turning-chatgpt-ads-into-conversations-488949"
+      },
+      {
+        "topic": "Finance News",
+        "title": "Google says cutting-edge AI code stolen in Christmas hack",
+        "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "topic": "Finance News",
+        "title": "The end of the world? Why some experts are worried - and others aren't",
+        "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "grounding_sources": [],
+    "attempts": 0,
+    "steps": [
+      {
+        "step": "load_memory",
+        "status": "ok",
+        "detail": "Loaded exclusion memory: 8 books, 8 marketing tactics, 8 capital strategies."
+      },
+      {
+        "step": "fetch_live_signals",
+        "status": "ok",
+        "detail": "Collected 4 live RSS headlines across marketing, business, and investing."
+      },
+      {
+        "step": "llm_research",
+        "status": "skipped",
+        "detail": "GEMINI_API_KEY not configured; falling back to curated zero-repeat catalog enriched with live signals."
+      }
+    ]
+  },
+  "cycles": {
+    "books": 1,
+    "marketing": 1,
+    "capital": 1
+  },
+  "catalog_sizes": {
+    "books": 36,
+    "marketing": 36,
+    "capital": 36
+  },
+  "used_counts": {
+    "books": 9,
+    "marketing": 9,
+    "capital": 9
+  },
+  "book": {
+    "id": "bk-009",
+    "title": "Contagious: Why Things Catch On",
+    "author": "Jonah Berger",
+    "year": 2013,
+    "category": "Viral Marketing",
+    "reading_time": "5 hr",
+    "accent": "#9E2A2B",
+    "thesis": "Word of mouth outperforms paid ads—and sharing is engineered through six STEPPS: Social Currency, Triggers, Emotion, Public, Practical Value, and Stories.",
+    "pillars": [
+      {
+        "title": "Social Currency",
+        "detail": "People share content that makes them look sharp, informed, or ahead of the curve to friends and peers."
+      },
+      {
+        "title": "Everyday Triggers",
+        "detail": "Tie your product or idea to a frequent environmental cue so it pops into mind repeatedly without ad spend."
+      },
+      {
+        "title": "Trojan Horse Stories",
+        "detail": "Embed your brand inside a story so people cannot retell the lesson without mentioning you."
+      }
+    ],
+    "key_idea": "Top-of-mind drives tip-of-tongue.",
+    "daily_action": "Brainstorm one daily cue (morning coffee, Monday meeting, payday) you can attach your offer to in content.",
+    "decision_context": "Best when designing referral loops, social campaigns, or organic launches."
+  },
+  "marketing": {
+    "id": "mk-009",
+    "name": "The Peak-End Rule",
+    "category": "Retention & Referral",
+    "trigger": "Memory Compression",
+    "difficulty": "Medium",
+    "impact_score": 9.1,
+    "accent": "#386641",
+    "mechanism": "Customers do not remember the average quality of every minute—they judge the entire experience by its single emotional peak and its final moment.",
+    "real_world_example": "Hotels handing out warm cookies at check-in or personalized farewell notes earn disproportionate 5-star reviews and referrals.",
+    "swipe_before": "Standard auto-receipt: 'Order #4821 complete.'",
+    "swipe_after": "Personal welcome note + unexpected quick-start bonus PDF + crisp 30-day check-in email.",
+    "playbook_steps": [
+      "Map your customer journey and pick one moment to turn into a memorable high point.",
+      "Upgrade the final goodbye (delivery box, offboarding recap, thank-you video) with genuine warmth.",
+      "Ask for a review or referral immediately after the peak moment—never during friction."
+    ],
+    "ethics_guardrail": "Deliver reliable fundamentals first; delight works best atop rock-solid core quality.",
+    "metric_to_track": "NPS, Review Rating & Organic Referral %"
+  },
+  "capital": {
+    "id": "cp-009",
+    "name": "REIT & Fractional Real-Asset Cash Flow",
+    "category": "Real Estate",
+    "risk_tier": "Moderate",
+    "risk_score": 5,
+    "liquidity": "High (public REITs)",
+    "time_horizon": "5–15 years",
+    "annual_rate_pct": 8.5,
+    "accent": "#2E4057",
+    "core_mechanism": "Invest smaller capital sums into publicly traded Real Estate Investment Trusts (warehouses, data centers, healthcare, retail) that distribute rental income periodically.",
+    "why_money_grows": "Combines rental cash distributions with long-term lease inflation adjustments—without tenant calls or massive down payments.",
+    "risk_controls": "Inspect debt leverage ratios, interest-rate sensitivity, and occupancy rates across sectors.",
+    "first_step": "Compare 3 diversified REIT funds by fee ratio, debt load, and historical occupancy consistency."
+  }
+}

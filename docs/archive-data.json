@@ -3,16 +3,16 @@
   "language": "English",
   "timezone": "Asia/Kathmandu",
   "schedule": "8:00 AM NPT Daily (02:15 UTC)",
-  "updated_at_npt": "2026-12-29 15:14 NPT",
+  "updated_at_npt": "2026-12-30 15:02 NPT",
   "catalog_sizes": {
     "books": 36,
     "marketing": 36,
     "capital": 36
   },
   "used_counts": {
-    "books": 8,
-    "marketing": 8,
-    "capital": 8
+    "books": 9,
+    "marketing": 9,
+    "capital": 9
   },
   "cycles": {
     "books": 1,
@@ -155,6 +155,24 @@
       "capital_category": "Real Assets",
       "capital_risk_tier": "Moderate",
       "capital_rate_pct": 15.0,
+      "has_uploaded_image": false
+    },
+    {
+      "edition_number": 9,
+      "date": "2026-12-30",
+      "agent_mode": "live-signals-curated",
+      "book_id": "bk-009",
+      "book_title": "Contagious: Why Things Catch On",
+      "book_category": "Viral Marketing",
+      "marketing_id": "mk-009",
+      "marketing_name": "The Peak-End Rule",
+      "marketing_category": "Retention & Referral",
+      "marketing_impact": 9.1,
+      "capital_id": "cp-009",
+      "capital_name": "REIT & Fractional Real-Asset Cash Flow",
+      "capital_category": "Real Estate",
+      "capital_risk_tier": "Moderate",
+      "capital_rate_pct": 8.5,
       "has_uploaded_image": false
     }
   ],
