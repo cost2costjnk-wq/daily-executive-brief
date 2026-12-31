@@ -1,0 +1,133 @@
+{
+  "edition_number": 10,
+  "date": "2026-12-31",
+  "language": "English",
+  "language_code": "en",
+  "timezone": "Asia/Kathmandu",
+  "schedule": "8:00 AM NPT Daily (02:15 UTC)",
+  "generated_at_npt": "2026-12-31 15:07 NPT",
+  "agent_mode": "live-signals-curated",
+  "agent_trace": {
+    "agent_mode": "live-signals-curated",
+    "started_at_npt": "2026-12-31 15:07:29 NPT",
+    "completed_at_npt": "2026-12-31 15:07:30 NPT",
+    "live_signals": [
+      {
+        "topic": "Marketing",
+        "title": "Google updates Search profiles with design update, lower subscriber requirements and single login",
+        "url": "https://searchengineland.com/google-updates-search-profiles-with-design-update-lower-subscriber-requirements-and-single-login-488827"
+      },
+      {
+        "topic": "Marketing",
+        "title": "OpenAI is turning ChatGPT ads into conversations",
+        "url": "https://searchengineland.com/openai-is-turning-chatgpt-ads-into-conversations-488949"
+      },
+      {
+        "topic": "Finance News",
+        "title": "Household energy bills forecast to fall in spring - but by just 1%",
+        "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "topic": "Finance News",
+        "title": "Trump signs legislation to ban Chinese cars from US market",
+        "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "grounding_sources": [],
+    "attempts": 0,
+    "steps": [
+      {
+        "step": "load_memory",
+        "status": "ok",
+        "detail": "Loaded exclusion memory: 9 books, 9 marketing tactics, 9 capital strategies."
+      },
+      {
+        "step": "fetch_live_signals",
+        "status": "ok",
+        "detail": "Collected 4 live RSS headlines across marketing, business, and investing."
+      },
+      {
+        "step": "llm_research",
+        "status": "skipped",
+        "detail": "GEMINI_API_KEY not configured; falling back to curated zero-repeat catalog enriched with live signals."
+      }
+    ]
+  },
+  "cycles": {
+    "books": 1,
+    "marketing": 1,
+    "capital": 1
+  },
+  "catalog_sizes": {
+    "books": 36,
+    "marketing": 36,
+    "capital": 36
+  },
+  "used_counts": {
+    "books": 10,
+    "marketing": 10,
+    "capital": 10
+  },
+  "book": {
+    "id": "bk-010",
+    "title": "Never Split the Difference",
+    "author": "Chris Voss",
+    "year": 2016,
+    "category": "Negotiation & Sales",
+    "reading_time": "6 hr",
+    "accent": "#2C3E50",
+    "thesis": "Negotiation is not a math contest—it is an emotional discovery process built on tactical empathy, calibrated questions, and calm silence.",
+    "pillars": [
+      {
+        "title": "Label Emotions",
+        "detail": "Naming the other side's concern ('It sounds like timing feels tight') lowers defensiveness faster than arguing."
+      },
+      {
+        "title": "Calibrated 'How' & 'What'",
+        "detail": "Ask 'How am I supposed to do that?' to invite the counterparty to solve your constraint collaboratively."
+      },
+      {
+        "title": "Welcome 'No'",
+        "detail": "Giving people permission to say 'no' makes them feel safe and unlocks honest dialogue."
+      }
+    ],
+    "key_idea": "He who has learned to disagree without being disagreeable has discovered the most valuable secret of negotiation.",
+    "daily_action": "Practice one mirror (repeat the last 1–3 key words calmly) plus a 4-second pause in a conversation today.",
+    "decision_context": "Best before pricing talks, vendor renewals, or partnership deals."
+  },
+  "marketing": {
+    "id": "mk-010",
+    "name": "IKEA Effect Co-Creation",
+    "category": "Product Marketing",
+    "trigger": "Effort Justification",
+    "difficulty": "Medium",
+    "impact_score": 8.5,
+    "accent": "#34568B",
+    "mechanism": "People assign disproportionately higher value and loyalty to things they partially customize, assemble, or co-design themselves.",
+    "real_world_example": "Build-your-own bundle builders, Notion template starters, and custom onboarding workspaces raise activation and retention dramatically.",
+    "swipe_before": "Here is your pre-built marketing plan.",
+    "swipe_after": "Pick your 3 priority goals below and we'll generate your tailored 30-day plan.",
+    "playbook_steps": [
+      "Give buyers 2–3 quick, rewarding customization choices early in onboarding.",
+      "Keep effort light and successful—frustration reverses the effect.",
+      "Celebrate the user's finished setup visually so ownership clicks immediately."
+    ],
+    "ethics_guardrail": "Avoid offloading tedious setup work; customize choices that genuinely improve fit.",
+    "metric_to_track": "Day-7 Activation & Retention Rate"
+  },
+  "capital": {
+    "id": "cp-010",
+    "name": "Barbell Capital Allocation",
+    "category": "Portfolio Design",
+    "risk_tier": "Moderate",
+    "risk_score": 4,
+    "liquidity": "Blended",
+    "time_horizon": "3–10+ years",
+    "annual_rate_pct": 9.5,
+    "accent": "#2B2D42",
+    "core_mechanism": "Place 85–90% of wealth in rock-solid conservative reserves/broad index anchors and allocate 10–15% into asymmetric small bets with capped downside and huge upside potential.",
+    "why_money_grows": "Eliminates catastrophic wipeout risk while keeping exposure to breakout ventures, micro-equity, or high-leverage digital assets.",
+    "risk_controls": "Treat the speculative sleeve as strictly capped—never refill losing high-risk bets from the safe core bucket.",
+    "first_step": "Tag every current asset as either 'Safety Core' or 'Asymmetric Upside' and verify total speculative weight stays under 15%."
+  }
+}

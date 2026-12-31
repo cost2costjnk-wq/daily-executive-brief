@@ -3,16 +3,16 @@
   "language": "English",
   "timezone": "Asia/Kathmandu",
   "schedule": "8:00 AM NPT Daily (02:15 UTC)",
-  "updated_at_npt": "2026-12-30 15:02 NPT",
+  "updated_at_npt": "2026-12-31 15:07 NPT",
   "catalog_sizes": {
     "books": 36,
     "marketing": 36,
     "capital": 36
   },
   "used_counts": {
-    "books": 9,
-    "marketing": 9,
-    "capital": 9
+    "books": 10,
+    "marketing": 10,
+    "capital": 10
   },
   "cycles": {
     "books": 1,
@@ -173,6 +173,24 @@
       "capital_category": "Real Estate",
       "capital_risk_tier": "Moderate",
       "capital_rate_pct": 8.5,
+      "has_uploaded_image": false
+    },
+    {
+      "edition_number": 10,
+      "date": "2026-12-31",
+      "agent_mode": "live-signals-curated",
+      "book_id": "bk-010",
+      "book_title": "Never Split the Difference",
+      "book_category": "Negotiation & Sales",
+      "marketing_id": "mk-010",
+      "marketing_name": "IKEA Effect Co-Creation",
+      "marketing_category": "Product Marketing",
+      "marketing_impact": 8.5,
+      "capital_id": "cp-010",
+      "capital_name": "Barbell Capital Allocation",
+      "capital_category": "Portfolio Design",
+      "capital_risk_tier": "Moderate",
+      "capital_rate_pct": 9.5,
       "has_uploaded_image": false
     }
   ],
