@@ -1,0 +1,133 @@
+{
+  "edition_number": 11,
+  "date": "2027-01-01",
+  "language": "English",
+  "language_code": "en",
+  "timezone": "Asia/Kathmandu",
+  "schedule": "8:00 AM NPT Daily (02:15 UTC)",
+  "generated_at_npt": "2027-01-01 15:28 NPT",
+  "agent_mode": "live-signals-curated",
+  "agent_trace": {
+    "agent_mode": "live-signals-curated",
+    "started_at_npt": "2027-01-01 15:28:40 NPT",
+    "completed_at_npt": "2027-01-01 15:28:41 NPT",
+    "live_signals": [
+      {
+        "topic": "Marketing",
+        "title": "Google updates Search profiles with design update, lower subscriber requirements and single login",
+        "url": "https://searchengineland.com/google-updates-search-profiles-with-design-update-lower-subscriber-requirements-and-single-login-488827"
+      },
+      {
+        "topic": "Marketing",
+        "title": "OpenAI is turning ChatGPT ads into conversations",
+        "url": "https://searchengineland.com/openai-is-turning-chatgpt-ads-into-conversations-488949"
+      },
+      {
+        "topic": "Finance News",
+        "title": "Energy bills rise for millions as higher prices kick in",
+        "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "topic": "Finance News",
+        "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+        "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "grounding_sources": [],
+    "attempts": 0,
+    "steps": [
+      {
+        "step": "load_memory",
+        "status": "ok",
+        "detail": "Loaded exclusion memory: 10 books, 10 marketing tactics, 10 capital strategies."
+      },
+      {
+        "step": "fetch_live_signals",
+        "status": "ok",
+        "detail": "Collected 4 live RSS headlines across marketing, business, and investing."
+      },
+      {
+        "step": "llm_research",
+        "status": "skipped",
+        "detail": "GEMINI_API_KEY not configured; falling back to curated zero-repeat catalog enriched with live signals."
+      }
+    ]
+  },
+  "cycles": {
+    "books": 1,
+    "marketing": 1,
+    "capital": 1
+  },
+  "catalog_sizes": {
+    "books": 36,
+    "marketing": 36,
+    "capital": 36
+  },
+  "used_counts": {
+    "books": 11,
+    "marketing": 11,
+    "capital": 11
+  },
+  "book": {
+    "id": "bk-011",
+    "title": "The Lean Startup",
+    "author": "Eric Ries",
+    "year": 2011,
+    "category": "Product & Execution",
+    "reading_time": "6 hr",
+    "accent": "#34568B",
+    "thesis": "Startups waste most capital building things nobody wants. Rapid Build-Measure-Learn loops turn assumptions into validated learning fast.",
+    "pillars": [
+      {
+        "title": "Minimum Viable Product",
+        "detail": "Launch the smallest real test that answers your riskiest demand hypothesis—not a stripped-down dream product."
+      },
+      {
+        "title": "Actionable vs. Vanity Metrics",
+        "detail": "Ignore raw pageviews; track cohort retention, paid conversion, and referral rate that reflect real value."
+      },
+      {
+        "title": "Pivot or Persevere",
+        "detail": "Set objective experiment thresholds upfront so ego never drags out a weak idea."
+      }
+    ],
+    "key_idea": "The only way to win is to learn faster than anyone else.",
+    "daily_action": "Convert one big assumption on your roadmap into a 48-hour smoke test before writing extra code or buying stock.",
+    "decision_context": "Best when launching a new offer, side project, or feature."
+  },
+  "marketing": {
+    "id": "mk-011",
+    "name": "Two-Sided Persuasion",
+    "category": "Trust & Credibility",
+    "trigger": "Honesty Disarming",
+    "difficulty": "Low",
+    "impact_score": 8.6,
+    "accent": "#5B3E31",
+    "mechanism": "Acknowledging a genuine minor flaw or stating explicitly who your product is NOT for makes every remaining strength feel twice as credible.",
+    "real_world_example": "Avis's iconic 'We're #2. We try harder.' and Buckley's 'It tastes awful. And it works.' captured massive trust instantly.",
+    "swipe_before": "The perfect tool for every business on Earth!",
+    "swipe_after": "Not built for Fortune 500 procurement teams—engineered specifically for lean 2–20 person operators who want zero bloat.",
+    "playbook_steps": [
+      "Include a short 'Who This Is NOT For' box on your main sales page.",
+      "Turn one real constraint (small batches, focused feature set) into a deliberate advantage.",
+      "Track lead quality—mismatched inquiries drop while serious buyers convert faster."
+    ],
+    "ethics_guardrail": "Never manufacture fake humblebrags; state an authentic tradeoff clearly.",
+    "metric_to_track": "Qualified Lead Ratio & Churn Rate"
+  },
+  "capital": {
+    "id": "cp-011",
+    "name": "Micro-Digital Asset Acquisition",
+    "category": "Entrepreneurial Capital",
+    "risk_tier": "Growth",
+    "risk_score": 7,
+    "liquidity": "Low",
+    "time_horizon": "1–4 years",
+    "annual_rate_pct": 20.0,
+    "accent": "#34568B",
+    "core_mechanism": "Instead of building from zero, acquire an existing tiny profitable newsletter, niche website, mobile utility, or micro-SaaS at 24–36× monthly profit and improve conversion/retention.",
+    "why_money_grows": "Cash flow begins on day one while operational improvements raise both monthly profit AND eventual exit valuation multiple.",
+    "risk_controls": "Verify raw analytics, payment processor exports, traffic concentration, and use escrow protection on every closing.",
+    "first_step": "Browse vetted micro-acquisition marketplaces for 20 minutes to learn real valuation multiples in one niche you understand."
+  }
+}

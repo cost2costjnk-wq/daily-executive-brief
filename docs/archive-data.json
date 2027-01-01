@@ -3,16 +3,16 @@
   "language": "English",
   "timezone": "Asia/Kathmandu",
   "schedule": "8:00 AM NPT Daily (02:15 UTC)",
-  "updated_at_npt": "2026-12-31 15:07 NPT",
+  "updated_at_npt": "2027-01-01 15:28 NPT",
   "catalog_sizes": {
     "books": 36,
     "marketing": 36,
     "capital": 36
   },
   "used_counts": {
-    "books": 10,
-    "marketing": 10,
-    "capital": 10
+    "books": 11,
+    "marketing": 11,
+    "capital": 11
   },
   "cycles": {
     "books": 1,
@@ -191,6 +191,24 @@
       "capital_category": "Portfolio Design",
       "capital_risk_tier": "Moderate",
       "capital_rate_pct": 9.5,
+      "has_uploaded_image": false
+    },
+    {
+      "edition_number": 11,
+      "date": "2027-01-01",
+      "agent_mode": "live-signals-curated",
+      "book_id": "bk-011",
+      "book_title": "The Lean Startup",
+      "book_category": "Product & Execution",
+      "marketing_id": "mk-011",
+      "marketing_name": "Two-Sided Persuasion",
+      "marketing_category": "Trust & Credibility",
+      "marketing_impact": 8.6,
+      "capital_id": "cp-011",
+      "capital_name": "Micro-Digital Asset Acquisition",
+      "capital_category": "Entrepreneurial Capital",
+      "capital_risk_tier": "Growth",
+      "capital_rate_pct": 20.0,
       "has_uploaded_image": false
     }
   ],

@@ -12,7 +12,8 @@
     "bk-007",
     "bk-008",
     "bk-009",
-    "bk-010"
+    "bk-010",
+    "bk-011"
   ],
   "used_marketing": [
     "mk-001",
@@ -24,7 +25,8 @@
     "mk-007",
     "mk-008",
     "mk-009",
-    "mk-010"
+    "mk-010",
+    "mk-011"
   ],
   "used_capital": [
     "cp-001",
@@ -36,7 +38,8 @@
     "cp-007",
     "cp-008",
     "cp-009",
-    "cp-010"
+    "cp-010",
+    "cp-011"
   ],
   "used_image_hashes": [],
   "cycles": {
@@ -216,6 +219,24 @@
       "capital_category": "Portfolio Design",
       "capital_risk_tier": "Moderate",
       "capital_rate_pct": 9.5,
+      "has_uploaded_image": false
+    },
+    {
+      "edition_number": 11,
+      "date": "2027-01-01",
+      "agent_mode": "live-signals-curated",
+      "book_id": "bk-011",
+      "book_title": "The Lean Startup",
+      "book_category": "Product & Execution",
+      "marketing_id": "mk-011",
+      "marketing_name": "Two-Sided Persuasion",
+      "marketing_category": "Trust & Credibility",
+      "marketing_impact": 8.6,
+      "capital_id": "cp-011",
+      "capital_name": "Micro-Digital Asset Acquisition",
+      "capital_category": "Entrepreneurial Capital",
+      "capital_risk_tier": "Growth",
+      "capital_rate_pct": 20.0,
       "has_uploaded_image": false
     }
   ],
