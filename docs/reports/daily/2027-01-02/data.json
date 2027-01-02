@@ -1,0 +1,133 @@
+{
+  "edition_number": 12,
+  "date": "2027-01-02",
+  "language": "English",
+  "language_code": "en",
+  "timezone": "Asia/Kathmandu",
+  "schedule": "8:00 AM NPT Daily (02:15 UTC)",
+  "generated_at_npt": "2027-01-02 14:50 NPT",
+  "agent_mode": "live-signals-curated",
+  "agent_trace": {
+    "agent_mode": "live-signals-curated",
+    "started_at_npt": "2027-01-02 14:50:15 NPT",
+    "completed_at_npt": "2027-01-02 14:50:16 NPT",
+    "live_signals": [
+      {
+        "topic": "Marketing",
+        "title": "Google updates Search profiles with design update, lower subscriber requirements and single login",
+        "url": "https://searchengineland.com/google-updates-search-profiles-with-design-update-lower-subscriber-requirements-and-single-login-488827"
+      },
+      {
+        "topic": "Marketing",
+        "title": "OpenAI is turning ChatGPT ads into conversations",
+        "url": "https://searchengineland.com/openai-is-turning-chatgpt-ads-into-conversations-488949"
+      },
+      {
+        "topic": "Finance News",
+        "title": "Energy bills rise for millions as price cap jumps by 26%",
+        "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+        "topic": "Finance News",
+        "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+        "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "grounding_sources": [],
+    "attempts": 0,
+    "steps": [
+      {
+        "step": "load_memory",
+        "status": "ok",
+        "detail": "Loaded exclusion memory: 11 books, 11 marketing tactics, 11 capital strategies."
+      },
+      {
+        "step": "fetch_live_signals",
+        "status": "ok",
+        "detail": "Collected 4 live RSS headlines across marketing, business, and investing."
+      },
+      {
+        "step": "llm_research",
+        "status": "skipped",
+        "detail": "GEMINI_API_KEY not configured; falling back to curated zero-repeat catalog enriched with live signals."
+      }
+    ]
+  },
+  "cycles": {
+    "books": 1,
+    "marketing": 1,
+    "capital": 1
+  },
+  "catalog_sizes": {
+    "books": 36,
+    "marketing": 36,
+    "capital": 36
+  },
+  "used_counts": {
+    "books": 12,
+    "marketing": 12,
+    "capital": 12
+  },
+  "book": {
+    "id": "bk-012",
+    "title": "Deep Work",
+    "author": "Cal Newport",
+    "year": 2016,
+    "category": "Focus & Output",
+    "reading_time": "6 hr",
+    "accent": "#1D3557",
+    "thesis": "Rare, uninterrupted cognitive focus is becoming both increasingly scarce and extraordinarily valuable in a distraction-saturated economy.",
+    "pillars": [
+      {
+        "title": "Batch Shallow Work",
+        "detail": "Contain emails, messages, and admin into narrow scheduled windows so they stop fracturing prime hours."
+      },
+      {
+        "title": "Ritualize Deep Blocks",
+        "detail": "Define location, duration, and phone rules upfront to drop straight into peak concentration."
+      },
+      {
+        "title": "Quit Attention Switching",
+        "detail": "Every quick glance at notifications leaves attention residue that reduces output quality for 15–20 minutes."
+      }
+    ],
+    "key_idea": "High-Quality Work Produced = Time Spent × Intensity of Focus.",
+    "daily_action": "Block one 90-minute phone-free morning window tomorrow for your single highest-leverage deliverable.",
+    "decision_context": "Best when feeling busy all day with little meaningful progress."
+  },
+  "marketing": {
+    "id": "mk-012",
+    "name": "Endowment Trial Framing",
+    "category": "Retention & Trials",
+    "trigger": "Ownership Attachment",
+    "difficulty": "Medium",
+    "impact_score": 8.8,
+    "accent": "#2A6F97",
+    "mechanism": "Once someone uses an asset inside their daily routine and stores personal progress inside it, walking away feels like losing something they already own.",
+    "real_world_example": "Cloud storage and music apps let users build real archives during free tiers before introducing seamless upgrade prompts.",
+    "swipe_before": "Start a limited preview demo.",
+    "swipe_after": "Claim your personal workspace—everything you build stays yours for 14 full days.",
+    "playbook_steps": [
+      "Focus trial onboarding on importing real user data or creating one tangible deliverable fast.",
+      "Show a clear summary of saved assets and hours logged 48 hours before trial ends.",
+      "Send a graceful export option if they choose not to continue."
+    ],
+    "ethics_guardrail": "Never trap or hold customer data hostage to coerce renewals.",
+    "metric_to_track": "Trial-to-Paid Conversion %"
+  },
+  "capital": {
+    "id": "cp-012",
+    "name": "High-ROI Automation & Skill Capital",
+    "category": "Leverage Capital",
+    "risk_tier": "Moderate",
+    "risk_score": 4,
+    "liquidity": "Illiquid (Intangible)",
+    "time_horizon": "6–24 months",
+    "annual_rate_pct": 25.0,
+    "accent": "#4A4E69",
+    "core_mechanism": "Invest surplus cash into targeted software automation, specialized mentorship, or high-income operational skills that compress delivery time or lift pricing power permanently.",
+    "why_money_grows": "Unlike single-use purchases, compounding capability raises your recurring income floor across every future project and year.",
+    "risk_controls": "Demand clear measurable payback (hours saved or revenue unlocked inside 90 days) before buying any course or tool.",
+    "first_step": "List your single most expensive repetitive weekly bottleneck and test one automation or training asset to eliminate it."
+  }
+}

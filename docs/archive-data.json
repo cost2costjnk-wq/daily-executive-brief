@@ -3,16 +3,16 @@
   "language": "English",
   "timezone": "Asia/Kathmandu",
   "schedule": "8:00 AM NPT Daily (02:15 UTC)",
-  "updated_at_npt": "2027-01-01 15:28 NPT",
+  "updated_at_npt": "2027-01-02 14:50 NPT",
   "catalog_sizes": {
     "books": 36,
     "marketing": 36,
     "capital": 36
   },
   "used_counts": {
-    "books": 11,
-    "marketing": 11,
-    "capital": 11
+    "books": 12,
+    "marketing": 12,
+    "capital": 12
   },
   "cycles": {
     "books": 1,
@@ -209,6 +209,24 @@
       "capital_category": "Entrepreneurial Capital",
       "capital_risk_tier": "Growth",
       "capital_rate_pct": 20.0,
+      "has_uploaded_image": false
+    },
+    {
+      "edition_number": 12,
+      "date": "2027-01-02",
+      "agent_mode": "live-signals-curated",
+      "book_id": "bk-012",
+      "book_title": "Deep Work",
+      "book_category": "Focus & Output",
+      "marketing_id": "mk-012",
+      "marketing_name": "Endowment Trial Framing",
+      "marketing_category": "Retention & Trials",
+      "marketing_impact": 8.8,
+      "capital_id": "cp-012",
+      "capital_name": "High-ROI Automation & Skill Capital",
+      "capital_category": "Leverage Capital",
+      "capital_risk_tier": "Moderate",
+      "capital_rate_pct": 25.0,
       "has_uploaded_image": false
     }
   ],
